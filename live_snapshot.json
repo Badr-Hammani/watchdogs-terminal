@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01 22:59:37 UTC",
+  "updated_at": "2026-12-01 23:00:19 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "22:59:27 UTC",
-      "generated_epoch": 1796165967.2034187,
+      "timestamp": "23:00:07 UTC",
+      "generated_epoch": 1796166007.2544184,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
@@ -24,9 +24,9 @@
           "detail": "Floating PnL: $+0.00 (Limit: -$200.00)"
         },
         "daily_circuit_breaker": {
-          "passed": false,
+          "passed": true,
           "name": "Daily Circuit Breaker (Max 2 Trades)",
-          "detail": "2/2 Trades | 2/2 Losses | Daily PnL: $-199.97 | Since reset: $-200.32 of -$350.00"
+          "detail": "0/2 Trades | 0/2 Losses | Daily PnL: $+0.00 | Since reset: $-0.00 of -$350.00"
         },
         "loss_floor": {
           "passed": true,
@@ -44,8 +44,8 @@
           "detail": "Market Open"
         }
       },
-      "all_rules_passed": false,
-      "rules_block_reason": "Daily Circuit Breaker Triggered (2/2 trades used)",
+      "all_rules_passed": true,
+      "rules_block_reason": null,
       "watchdog": {
         "status": "ONLINE & ARMED",
         "connected": true,
@@ -69,9 +69,9 @@
         "progress_pct": 0,
         "max_loss_floor": 9000.0,
         "safety_buffer": 501.53,
-        "daily_trades_used": 2,
+        "daily_trades_used": 0,
         "max_daily_trades": 2,
-        "daily_losses_used": 2,
+        "daily_losses_used": 0,
         "daily_drawdown_risk": "1.07% per trade"
       },
       "market": {
@@ -91,9 +91,9 @@
       },
       "session": {
         "active": false,
-        "status_label": "UTC 22:59",
-        "current_hour_utc": 22,
-        "current_min_utc": 59
+        "status_label": "UTC 23:00",
+        "current_hour_utc": 23,
+        "current_min_utc": 0
       },
       "execution": {
         "armed_lot_size": "0.14 Lots",
@@ -1416,11 +1416,11 @@
           "value": 3629.24
         }
       ],
-      "state_age_sec": 10,
+      "state_age_sec": 12,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-01T22:59:27.219158+00:00",
-        "heartbeat_epoch": 1796165967.219159,
+        "heartbeat_utc": "2026-12-01T23:00:07.254418+00:00",
+        "heartbeat_epoch": 1796166007.2544184,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": true,
         "terminal_autotrading": true,
@@ -1438,7 +1438,6 @@
         "can_trade": true
       },
       "bot_logs": [
-        "[2026-12-01 18:00:19 UTC] [FTMO] EVAL bar 12-01 17:45: off-session (bar hour 17:00 UTC)",
         "[2026-12-01 18:15:00 UTC] [FTMO] EVAL bar 12-01 18:00: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:30:01 UTC] [FTMO] EVAL bar 12-01 18:15: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:45:02 UTC] [FTMO] EVAL bar 12-01 18:30: off-session (bar hour 18:00 UTC)",
@@ -1457,7 +1456,8 @@
         "[2026-12-01 22:02:18 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-01 22:02:22 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
         "[2026-12-01 22:02:42 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
-        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True"
+        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-01 23:00:07 UTC] [FTMO] daily reset 2026-12-01 23:00 UTC: day-start equity $9,501.53 (snapshot at reset)"
       ]
     },
     "exness": {
@@ -1505,7 +1505,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (7566 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (7567 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -2995,7 +2995,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 453992,
+      "state_age_sec": 454034,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3018,7 +3018,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-01 18:00:19 UTC] [FTMO] EVAL bar 12-01 17:45: off-session (bar hour 17:00 UTC)",
         "[2026-12-01 18:15:00 UTC] [FTMO] EVAL bar 12-01 18:00: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:30:01 UTC] [FTMO] EVAL bar 12-01 18:15: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:45:02 UTC] [FTMO] EVAL bar 12-01 18:30: off-session (bar hour 18:00 UTC)",
@@ -3037,7 +3036,8 @@
         "[2026-12-01 22:02:18 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-01 22:02:22 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
         "[2026-12-01 22:02:42 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
-        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True"
+        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-01 23:00:07 UTC] [FTMO] daily reset 2026-12-01 23:00 UTC: day-start equity $9,501.53 (snapshot at reset)"
       ]
     },
     "phase1": {
@@ -3085,7 +3085,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (7566 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (7567 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4659,7 +4659,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 453986,
+      "state_age_sec": 454028,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4682,7 +4682,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-01 18:00:19 UTC] [FTMO] EVAL bar 12-01 17:45: off-session (bar hour 17:00 UTC)",
         "[2026-12-01 18:15:00 UTC] [FTMO] EVAL bar 12-01 18:00: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:30:01 UTC] [FTMO] EVAL bar 12-01 18:15: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:45:02 UTC] [FTMO] EVAL bar 12-01 18:30: off-session (bar hour 18:00 UTC)",
@@ -4701,7 +4700,8 @@
         "[2026-12-01 22:02:18 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-01 22:02:22 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
         "[2026-12-01 22:02:42 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
-        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True"
+        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-01 23:00:07 UTC] [FTMO] daily reset 2026-12-01 23:00 UTC: day-start equity $9,501.53 (snapshot at reset)"
       ]
     },
     "competition": {
@@ -4749,7 +4749,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (7566 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (7567 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6313,7 +6313,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 453993,
+      "state_age_sec": 454035,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6336,7 +6336,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-01 18:00:19 UTC] [FTMO] EVAL bar 12-01 17:45: off-session (bar hour 17:00 UTC)",
         "[2026-12-01 18:15:00 UTC] [FTMO] EVAL bar 12-01 18:00: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:30:01 UTC] [FTMO] EVAL bar 12-01 18:15: off-session (bar hour 18:00 UTC)",
         "[2026-12-01 18:45:02 UTC] [FTMO] EVAL bar 12-01 18:30: off-session (bar hour 18:00 UTC)",
@@ -6355,7 +6354,8 @@
         "[2026-12-01 22:02:18 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-01 22:02:22 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
         "[2026-12-01 22:02:42 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
-        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True"
+        "[2026-12-01 22:03:03 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,501.53 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-01 23:00:07 UTC] [FTMO] daily reset 2026-12-01 23:00 UTC: day-start equity $9,501.53 (snapshot at reset)"
       ]
     }
   }
