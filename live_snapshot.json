@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02 01:00:15 UTC",
+  "updated_at": "2026-12-02 01:00:57 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "01:00:15 UTC",
-      "generated_epoch": 1796173215.277721,
+      "timestamp": "01:00:55 UTC",
+      "generated_epoch": 1796173255.332427,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
           "passed": true,
           "name": "3-Minute Hold Guard",
-          "detail": "LOCKED: -6298s / 180s elapsed",
+          "detail": "LOCKED: -6258s / 180s elapsed",
           "can_close": false
         },
         "news_filter": {
@@ -21,17 +21,17 @@
         "atlas_protector": {
           "passed": true,
           "name": "Atlas Protector (Floating DD < 2%)",
-          "detail": "Floating PnL: $+8.40 (Limit: -$200.00)"
+          "detail": "Floating PnL: $+2.50 (Limit: -$200.00)"
         },
         "daily_circuit_breaker": {
           "passed": true,
           "name": "Daily Circuit Breaker (Max 2 Trades)",
-          "detail": "1/2 Trades | 0/2 Losses | Daily PnL: $+0.00 | Since reset: $+8.15 of -$350.00"
+          "detail": "1/2 Trades | 0/2 Losses | Daily PnL: $+0.00 | Since reset: $+2.25 of -$350.00"
         },
         "loss_floor": {
           "passed": true,
           "name": "Max Drawdown Floor ($9,000.00)",
-          "detail": "Equity: $9,509.68 (Safety Cushion: $509.68)"
+          "detail": "Equity: $9,503.78 (Safety Cushion: $503.78)"
         },
         "anti_martingale": {
           "passed": true,
@@ -54,38 +54,38 @@
         "server": "FTMO-Server4",
         "ping": "32 ms",
         "refresh_interval_sec": 20,
-        "last_signal_eval": "bar 12-02 00:30: SELL"
+        "last_signal_eval": "bar 12-02 00:45: no signal: no 20-bar low break, lower wick too big | close=3587.04 VAH=3659.22 VAL=3605.26 hh20=3619.98 ll20=3583.64 ema50=3613.85 ema200=3626.78"
       },
       "account": {
         "login": 540338873,
         "name": "$10k FTMO Challenge 2-Step",
         "balance": 9501.28,
-        "equity": 9509.68,
+        "equity": 9503.78,
         "currency": "USD",
         "phase": "FTMO 2-Step 10K",
         "initial_balance": 10000.0,
         "target_amount": 11000.0,
-        "distance_to_target": 1490.32,
+        "distance_to_target": 1496.22,
         "progress_pct": 0,
         "max_loss_floor": 9000.0,
-        "safety_buffer": 509.68,
+        "safety_buffer": 503.78,
         "daily_trades_used": 1,
         "max_daily_trades": 2,
         "daily_losses_used": 0,
-        "daily_drawdown_risk": "1.06% per trade"
+        "daily_drawdown_risk": "1.09% per trade"
       },
       "market": {
         "symbol": "XAUUSD",
-        "bid": 3584.84,
-        "ask": 3585.36,
+        "bid": 3585.43,
+        "ask": 3585.95,
         "spread": 0.52,
-        "atr14": 6.75,
+        "atr14": 6.92,
         "vah": 3659.22,
         "val": 3605.26,
         "poc": 3632.24,
-        "dist_to_vah": 74.38,
-        "dist_to_val": -20.42,
-        "ema50": 3612.71,
+        "dist_to_vah": 73.79,
+        "dist_to_val": -19.83,
+        "ema50": 3612.73,
         "ema200": 3626.37,
         "regime": "STRONG BEARISH"
       },
@@ -97,7 +97,7 @@
       },
       "execution": {
         "armed_lot_size": "0.1 Lots",
-        "armed_risk_dollars": "$101.24 (1.06% Equity)",
+        "armed_risk_dollars": "$103.80 (1.09% Equity)",
         "armed_target_profit": "1:2.0 R:R",
         "open_positions": [
           {
@@ -106,15 +106,15 @@
             "type": "SELL",
             "volume": 0.1,
             "open_price": 3586.2,
-            "current_price": 3585.36,
+            "current_price": 3585.95,
             "sl": 3595.8,
             "tp": 3567.17,
-            "profit": 8.4,
+            "profit": 2.5,
             "time": 1796179514
           }
         ],
         "active_trade_count": 1,
-        "floating_pnl": 8.4,
+        "floating_pnl": 2.5,
         "live_logs": [
           "[2026-11-27 05:30:20 UTC] [FTMO] ORDER EXECUTED 2026-11-27T05:30:19.862001+00:00 BUY 0.07L XAUUSD @ 0.0 SL 3649.22 TP 3689.62 ticket 187219997 risk $94.26 (0.94%)",
           "[2026-11-27 05:37:20 UTC] [FTMO] CLOSED #187219997 BUY 0.07L 3662.7 -> 3649.07 P/L $-95.77 held 7m",
@@ -793,9 +793,9 @@
         {
           "time": 1796173200,
           "open": 3587.05,
-          "high": 3588.3,
-          "low": 3584.63,
-          "close": 3584.84
+          "high": 3590.59,
+          "low": 3584.53,
+          "close": 3585.43
         }
       ],
       "ema50_series": [
@@ -1117,7 +1117,7 @@
         },
         {
           "time": 1796173200,
-          "value": 3612.71
+          "value": 3612.73
         }
       ],
       "ema200_series": [
@@ -1442,11 +1442,11 @@
           "value": 3626.37
         }
       ],
-      "state_age_sec": 0,
+      "state_age_sec": 1,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-02T01:00:15.292765+00:00",
-        "heartbeat_epoch": 1796173215.2927651,
+        "heartbeat_utc": "2026-12-02T01:00:55.332427+00:00",
+        "heartbeat_epoch": 1796173255.332427,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": true,
         "terminal_autotrading": true,
@@ -1454,13 +1454,13 @@
         "account_trade_allowed": true,
         "login": 540338873,
         "server": "FTMO-Server4",
-        "equity": 9509.68,
+        "equity": 9503.78,
         "consecutive_failures": 0,
         "last_error": null,
         "last_signal_eval": "bar 12-02 00:45: no signal: no 20-bar low break, lower wick too big | close=3587.04 VAH=3659.22 VAL=3605.26 hh20=3619.98 ll20=3583.64 ema50=3613.85 ema200=3626.78",
         "last_order": "2026-12-02T00:45:14.085206+00:00 SELL 0.1L XAUUSD @ 0.0 SL 3595.8 TP 3567.17 ticket 188568703 risk $95.44 (1.00%)",
         "market_data_ok": true,
-        "stage": "evaluated",
+        "stage": "waiting_next_bar",
         "can_trade": true
       },
       "bot_logs": [
@@ -3021,7 +3021,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 461229,
+      "state_age_sec": 461271,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -4685,7 +4685,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 461224,
+      "state_age_sec": 461265,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -6339,7 +6339,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 461231,
+      "state_age_sec": 461272,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
