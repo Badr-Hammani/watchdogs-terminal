@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03 22:01:48 UTC",
+  "updated_at": "2026-12-03 22:02:29 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "22:01:30 UTC",
-      "generated_epoch": 1796335290.3616164,
+      "timestamp": "22:01:50 UTC",
+      "generated_epoch": 1796335310.3853893,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
@@ -1481,30 +1481,28 @@
           "value": 3682.27
         }
       ],
-      "state_age_sec": 17,
+      "state_age_sec": 39,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-03T22:01:30.374169+00:00",
-        "heartbeat_epoch": 1796335290.3741696,
+        "heartbeat_utc": "2026-12-03T22:02:24.293213+00:00",
+        "heartbeat_epoch": 1796335344.2932134,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
-        "connected": true,
-        "terminal_autotrading": true,
-        "api_trading_enabled": true,
-        "account_trade_allowed": true,
-        "login": 540338873,
-        "server": "FTMO-Server4",
-        "equity": 9488.56,
-        "consecutive_failures": 0,
-        "last_error": null,
+        "connected": false,
+        "terminal_autotrading": false,
+        "api_trading_enabled": false,
+        "account_trade_allowed": false,
+        "login": null,
+        "server": null,
+        "equity": null,
+        "consecutive_failures": 1,
+        "last_error": "initialize failed: (-6, 'Terminal: Authorization failed')",
         "last_signal_eval": "bar 12-03 21:30: off-session (bar hour 21:00 UTC)",
         "last_order": "2026-12-03T10:00:12.250067+00:00 BUY 0.06L XAUUSD @ 0.0 SL 3684.65 TP 3730.9 ticket 189259978 risk $92.49 (0.99%)",
         "market_data_ok": true,
-        "stage": "waiting_next_bar",
-        "can_trade": true
+        "stage": "connect",
+        "can_trade": false
       },
       "bot_logs": [
-        "[2026-12-03 17:00:07 UTC] [FTMO] EVAL bar 12-03 16:45: no signal: no 20-bar high break, upper wick too big | close=3738.49 VAH=3657.83 VAL=3592.39 hh20=3777.85 ll20=3724.99 ema50=3720.33 ema200=3669.08",
-        "[2026-12-03 17:15:08 UTC] [FTMO] EVAL bar 12-03 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:30:09 UTC] [FTMO] EVAL bar 12-03 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:45:10 UTC] [FTMO] EVAL bar 12-03 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 18:00:11 UTC] [FTMO] EVAL bar 12-03 17:45: off-session (bar hour 17:00 UTC)",
@@ -1522,7 +1520,9 @@
         "[2026-12-03 21:00:06 UTC] [FTMO] EVAL bar 12-03 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-03 21:15:07 UTC] [FTMO] EVAL bar 12-03 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-03 21:30:08 UTC] [FTMO] EVAL bar 12-03 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-03 22:02:10 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-03 22:02:24 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     },
     "exness": {
@@ -1570,7 +1570,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (10388 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (10389 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3060,7 +3060,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 623322,
+      "state_age_sec": 623364,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3083,8 +3083,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-03 17:00:07 UTC] [FTMO] EVAL bar 12-03 16:45: no signal: no 20-bar high break, upper wick too big | close=3738.49 VAH=3657.83 VAL=3592.39 hh20=3777.85 ll20=3724.99 ema50=3720.33 ema200=3669.08",
-        "[2026-12-03 17:15:08 UTC] [FTMO] EVAL bar 12-03 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:30:09 UTC] [FTMO] EVAL bar 12-03 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:45:10 UTC] [FTMO] EVAL bar 12-03 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 18:00:11 UTC] [FTMO] EVAL bar 12-03 17:45: off-session (bar hour 17:00 UTC)",
@@ -3102,7 +3100,9 @@
         "[2026-12-03 21:00:06 UTC] [FTMO] EVAL bar 12-03 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-03 21:15:07 UTC] [FTMO] EVAL bar 12-03 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-03 21:30:08 UTC] [FTMO] EVAL bar 12-03 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-03 22:02:10 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-03 22:02:24 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     },
     "phase1": {
@@ -3150,7 +3150,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (10388 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (10389 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4724,7 +4724,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 623316,
+      "state_age_sec": 623358,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4747,8 +4747,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-03 17:00:07 UTC] [FTMO] EVAL bar 12-03 16:45: no signal: no 20-bar high break, upper wick too big | close=3738.49 VAH=3657.83 VAL=3592.39 hh20=3777.85 ll20=3724.99 ema50=3720.33 ema200=3669.08",
-        "[2026-12-03 17:15:08 UTC] [FTMO] EVAL bar 12-03 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:30:09 UTC] [FTMO] EVAL bar 12-03 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:45:10 UTC] [FTMO] EVAL bar 12-03 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 18:00:11 UTC] [FTMO] EVAL bar 12-03 17:45: off-session (bar hour 17:00 UTC)",
@@ -4766,7 +4764,9 @@
         "[2026-12-03 21:00:06 UTC] [FTMO] EVAL bar 12-03 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-03 21:15:07 UTC] [FTMO] EVAL bar 12-03 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-03 21:30:08 UTC] [FTMO] EVAL bar 12-03 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-03 22:02:10 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-03 22:02:24 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     },
     "competition": {
@@ -4814,7 +4814,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (10388 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (10389 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6378,7 +6378,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 623323,
+      "state_age_sec": 623365,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6401,8 +6401,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-03 17:00:07 UTC] [FTMO] EVAL bar 12-03 16:45: no signal: no 20-bar high break, upper wick too big | close=3738.49 VAH=3657.83 VAL=3592.39 hh20=3777.85 ll20=3724.99 ema50=3720.33 ema200=3669.08",
-        "[2026-12-03 17:15:08 UTC] [FTMO] EVAL bar 12-03 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:30:09 UTC] [FTMO] EVAL bar 12-03 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 17:45:10 UTC] [FTMO] EVAL bar 12-03 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-03 18:00:11 UTC] [FTMO] EVAL bar 12-03 17:45: off-session (bar hour 17:00 UTC)",
@@ -6420,7 +6418,9 @@
         "[2026-12-03 21:00:06 UTC] [FTMO] EVAL bar 12-03 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-03 21:15:07 UTC] [FTMO] EVAL bar 12-03 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-03 21:30:08 UTC] [FTMO] EVAL bar 12-03 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-03 21:45:09 UTC] [FTMO] EVAL bar 12-03 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-03 22:02:10 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-03 22:02:24 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     }
   }
