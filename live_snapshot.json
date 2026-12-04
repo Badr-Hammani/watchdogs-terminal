@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-04 08:22:02 UTC",
+  "updated_at": "2026-12-04 08:22:44 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "08:21:49 UTC",
-      "generated_epoch": 1796372509.350583,
+      "timestamp": "08:22:29 UTC",
+      "generated_epoch": 1796372549.3974555,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
           "passed": true,
           "name": "3-Minute Hold Guard",
-          "detail": "LOCKED: -5897s / 180s elapsed",
-          "can_close": false
+          "detail": "Armed: Minimum 185s hold strictly enforced on any entry",
+          "can_close": true
         },
         "news_filter": {
           "passed": true,
@@ -21,22 +21,22 @@
         "atlas_protector": {
           "passed": true,
           "name": "Atlas Protector (Floating DD < 2%)",
-          "detail": "Floating PnL: $-92.72 (Limit: -$200.00)"
+          "detail": "Floating PnL: $+0.00 (Limit: -$200.00)"
         },
         "daily_circuit_breaker": {
           "passed": false,
           "name": "Daily Circuit Breaker (Max 2 Trades)",
-          "detail": "2/2 Trades | 0/2 Losses | Daily PnL: $+217.00 | Since reset: $+123.87 of -$350.00"
+          "detail": "2/2 Trades | 1/2 Losses | Daily PnL: $+108.72 | Since reset: $+108.31 of -$350.00"
         },
         "loss_floor": {
           "passed": true,
           "name": "Max Drawdown Floor ($9,000.00)",
-          "detail": "Equity: $9,612.43 (Safety Cushion: $612.43)"
+          "detail": "Equity: $9,596.87 (Safety Cushion: $596.87)"
         },
         "anti_martingale": {
           "passed": true,
           "name": "Anti-Martingale & Single Position Rule",
-          "detail": "1/1 Open Positions (Grid/Martingale Strictly Disabled)"
+          "detail": "0/1 Open Positions (Grid/Martingale Strictly Disabled)"
         },
         "weekend_filter": {
           "passed": true,
@@ -59,62 +59,49 @@
       "account": {
         "login": 540338873,
         "name": "$10k FTMO Challenge 2-Step",
-        "balance": 9705.15,
-        "equity": 9612.43,
+        "balance": 9596.87,
+        "equity": 9596.87,
         "currency": "USD",
         "phase": "FTMO 2-Step 10K",
         "initial_balance": 10000.0,
         "target_amount": 11000.0,
-        "distance_to_target": 1387.57,
+        "distance_to_target": 1403.13,
         "progress_pct": 0,
         "max_loss_floor": 9000.0,
-        "safety_buffer": 612.43,
+        "safety_buffer": 596.87,
         "daily_trades_used": 2,
         "max_daily_trades": 2,
-        "daily_losses_used": 0,
-        "daily_drawdown_risk": "1.01% per trade"
+        "daily_losses_used": 1,
+        "daily_drawdown_risk": "1.03% per trade"
       },
       "market": {
         "symbol": "XAUUSD",
-        "bid": 3643.98,
-        "ask": 3644.45,
+        "bid": 3645.89,
+        "ask": 3646.36,
         "spread": 0.47,
-        "atr14": 9.29,
+        "atr14": 9.41,
         "vah": 3749.82,
         "val": 3665.71,
         "poc": 3707.76,
-        "dist_to_vah": 105.84,
-        "dist_to_val": -21.73,
-        "ema50": 3687.95,
-        "ema200": 3682.78,
+        "dist_to_vah": 103.93,
+        "dist_to_val": -19.82,
+        "ema50": 3688.03,
+        "ema200": 3682.8,
         "regime": "STRONG BEARISH"
       },
       "session": {
         "active": true,
-        "status_label": "UTC 08:21",
+        "status_label": "UTC 08:22",
         "current_hour_utc": 8,
-        "current_min_utc": 21
+        "current_min_utc": 22
       },
       "execution": {
         "armed_lot_size": "0.07 Lots",
-        "armed_risk_dollars": "$97.52 (1.01% Equity)",
+        "armed_risk_dollars": "$98.84 (1.03% Equity)",
         "armed_target_profit": "1:2.0 R:R",
-        "open_positions": [
-          {
-            "ticket": 189702828,
-            "symbol": "XAUUSD",
-            "type": "SELL",
-            "volume": 0.08,
-            "open_price": 3632.86,
-            "current_price": 3644.45,
-            "sl": 3646.17,
-            "tp": 3606.18,
-            "profit": -92.72,
-            "time": 1796378407
-          }
-        ],
-        "active_trade_count": 1,
-        "floating_pnl": -92.72,
+        "open_positions": [],
+        "active_trade_count": 0,
+        "floating_pnl": 0,
         "live_logs": [
           "[2026-11-27 05:30:20 UTC] [FTMO] ORDER EXECUTED 2026-11-27T05:30:19.862001+00:00 BUY 0.07L XAUUSD @ 0.0 SL 3649.22 TP 3689.62 ticket 187219997 risk $94.26 (0.94%)",
           "[2026-11-27 05:37:20 UTC] [FTMO] CLOSED #187219997 BUY 0.07L 3662.7 -> 3649.07 P/L $-95.77 held 7m",
@@ -142,7 +129,8 @@
           "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
           "[2026-12-04 06:00:18 UTC] [FTMO] SIGNAL SELL BLOCKED: 1 position(s) already open",
           "[2026-12-04 07:03:43 UTC] [FTMO] CLOSED #189655912 SELL 0.08L 3661.89 -> 3634.74 P/L $+216.79 held 93m",
-          "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)"
+          "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)",
+          "[2026-12-04 08:22:29 UTC] [FTMO] CLOSED #189702828 SELL 0.08L 3632.86 -> 3646.37 P/L $-108.48 held 22m"
         ]
       },
       "closed_trades": [
@@ -153,9 +141,13 @@
           "volume": 0.08,
           "open_price": 3632.86,
           "open_utc": "2026-12-04 08:00",
-          "status": "OPEN",
+          "status": "CLOSED",
           "magic": 400500,
-          "comment": "FTMOAlpha"
+          "comment": "FTMOAlpha",
+          "close_price": 3646.37,
+          "close_utc": "2026-12-04 08:22",
+          "profit": -108.48,
+          "hold_min": 22
         },
         {
           "ticket": 189655912,
@@ -320,7 +312,8 @@
         "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
         "[2026-12-04 06:00:18 UTC] [FTMO] SIGNAL SELL BLOCKED: 1 position(s) already open",
         "[2026-12-04 07:03:43 UTC] [FTMO] CLOSED #189655912 SELL 0.08L 3661.89 -> 3634.74 P/L $+216.79 held 93m",
-        "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)"
+        "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)",
+        "[2026-12-04 08:22:29 UTC] [FTMO] CLOSED #189702828 SELL 0.08L 3632.86 -> 3646.37 P/L $-108.48 held 22m"
       ],
       "candles": [
         {
@@ -879,9 +872,9 @@
         {
           "time": 1796372100,
           "open": 3637.66,
-          "high": 3644.15,
+          "high": 3645.91,
           "low": 3637.66,
-          "close": 3643.98
+          "close": 3645.89
         }
       ],
       "ema50_series": [
@@ -1203,7 +1196,7 @@
         },
         {
           "time": 1796372100,
-          "value": 3687.95
+          "value": 3688.03
         }
       ],
       "ema200_series": [
@@ -1525,14 +1518,14 @@
         },
         {
           "time": 1796372100,
-          "value": 3682.78
+          "value": 3682.8
         }
       ],
-      "state_age_sec": 13,
+      "state_age_sec": 14,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-04T08:21:49.362679+00:00",
-        "heartbeat_epoch": 1796372509.3626792,
+        "heartbeat_utc": "2026-12-04T08:22:29.427670+00:00",
+        "heartbeat_epoch": 1796372549.42767,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": true,
         "terminal_autotrading": true,
@@ -1540,7 +1533,7 @@
         "account_trade_allowed": true,
         "login": 540338873,
         "server": "FTMO-Server4",
-        "equity": 9612.43,
+        "equity": 9596.87,
         "consecutive_failures": 0,
         "last_error": null,
         "last_signal_eval": "bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17",
@@ -1550,7 +1543,6 @@
         "can_trade": true
       },
       "bot_logs": [
-        "[2026-12-04 04:30:12 UTC] [FTMO] EVAL bar 12-04 04:15: no signal: no trend regime | close=3690.96 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3687.99 ema50=3723.59 ema200=3688.95",
         "[2026-12-04 04:45:13 UTC] [FTMO] EVAL bar 12-04 04:30: no signal: above VAL, lower wick too big | close=3684.56 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3685.08 ema50=3722.06 ema200=3689.17",
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
@@ -1569,7 +1561,8 @@
         "[2026-12-04 07:45:06 UTC] [FTMO] EVAL bar 12-04 07:30: no signal: no 20-bar low break | close=3634.59 VAH=3749.82 VAL=3665.71 hh20=3724.95 ll20=3632.91 ema50=3694.35 ema200=3683.32",
         "[2026-12-04 08:00:07 UTC] [FTMO] EVAL bar 12-04 07:45: SELL",
         "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)",
-        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17"
+        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17",
+        "[2026-12-04 08:22:29 UTC] [FTMO] CLOSED #189702828 SELL 0.08L 3632.86 -> 3646.37 P/L $-108.48 held 22m"
       ]
     },
     "exness": {
@@ -1617,7 +1610,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (11008 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (11009 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3107,7 +3100,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 660537,
+      "state_age_sec": 660578,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3130,7 +3123,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-04 04:30:12 UTC] [FTMO] EVAL bar 12-04 04:15: no signal: no trend regime | close=3690.96 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3687.99 ema50=3723.59 ema200=3688.95",
         "[2026-12-04 04:45:13 UTC] [FTMO] EVAL bar 12-04 04:30: no signal: above VAL, lower wick too big | close=3684.56 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3685.08 ema50=3722.06 ema200=3689.17",
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
@@ -3149,7 +3141,8 @@
         "[2026-12-04 07:45:06 UTC] [FTMO] EVAL bar 12-04 07:30: no signal: no 20-bar low break | close=3634.59 VAH=3749.82 VAL=3665.71 hh20=3724.95 ll20=3632.91 ema50=3694.35 ema200=3683.32",
         "[2026-12-04 08:00:07 UTC] [FTMO] EVAL bar 12-04 07:45: SELL",
         "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)",
-        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17"
+        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17",
+        "[2026-12-04 08:22:29 UTC] [FTMO] CLOSED #189702828 SELL 0.08L 3632.86 -> 3646.37 P/L $-108.48 held 22m"
       ]
     },
     "phase1": {
@@ -3197,7 +3190,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (11008 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (11009 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4771,7 +4764,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 660531,
+      "state_age_sec": 660573,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4794,7 +4787,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-04 04:30:12 UTC] [FTMO] EVAL bar 12-04 04:15: no signal: no trend regime | close=3690.96 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3687.99 ema50=3723.59 ema200=3688.95",
         "[2026-12-04 04:45:13 UTC] [FTMO] EVAL bar 12-04 04:30: no signal: above VAL, lower wick too big | close=3684.56 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3685.08 ema50=3722.06 ema200=3689.17",
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
@@ -4813,7 +4805,8 @@
         "[2026-12-04 07:45:06 UTC] [FTMO] EVAL bar 12-04 07:30: no signal: no 20-bar low break | close=3634.59 VAH=3749.82 VAL=3665.71 hh20=3724.95 ll20=3632.91 ema50=3694.35 ema200=3683.32",
         "[2026-12-04 08:00:07 UTC] [FTMO] EVAL bar 12-04 07:45: SELL",
         "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)",
-        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17"
+        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17",
+        "[2026-12-04 08:22:29 UTC] [FTMO] CLOSED #189702828 SELL 0.08L 3632.86 -> 3646.37 P/L $-108.48 held 22m"
       ]
     },
     "competition": {
@@ -4861,7 +4854,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (11008 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (11009 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6425,7 +6418,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 660538,
+      "state_age_sec": 660580,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6448,7 +6441,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-04 04:30:12 UTC] [FTMO] EVAL bar 12-04 04:15: no signal: no trend regime | close=3690.96 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3687.99 ema50=3723.59 ema200=3688.95",
         "[2026-12-04 04:45:13 UTC] [FTMO] EVAL bar 12-04 04:30: no signal: above VAL, lower wick too big | close=3684.56 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3685.08 ema50=3722.06 ema200=3689.17",
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
@@ -6467,7 +6459,8 @@
         "[2026-12-04 07:45:06 UTC] [FTMO] EVAL bar 12-04 07:30: no signal: no 20-bar low break | close=3634.59 VAH=3749.82 VAL=3665.71 hh20=3724.95 ll20=3632.91 ema50=3694.35 ema200=3683.32",
         "[2026-12-04 08:00:07 UTC] [FTMO] EVAL bar 12-04 07:45: SELL",
         "[2026-12-04 08:00:07 UTC] [FTMO] ORDER EXECUTED 2026-12-04T08:00:07.573051+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3646.17 TP 3606.18 ticket 189702828 risk $106.63 (1.10%)",
-        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17"
+        "[2026-12-04 08:15:08 UTC] [FTMO] EVAL bar 12-04 08:00: no signal: no 20-bar low break | close=3637.73 VAH=3749.82 VAL=3665.71 hh20=3703.45 ll20=3630.67 ema50=3689.75 ema200=3683.17",
+        "[2026-12-04 08:22:29 UTC] [FTMO] CLOSED #189702828 SELL 0.08L 3632.86 -> 3646.37 P/L $-108.48 held 22m"
       ]
     }
   }
