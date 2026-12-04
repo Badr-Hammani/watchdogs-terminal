@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04 05:45:16 UTC",
+  "updated_at": "2026-12-04 05:45:57 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "05:44:57 UTC",
-      "generated_epoch": 1796363097.795439,
+      "timestamp": "05:45:57 UTC",
+      "generated_epoch": 1796363157.8777652,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
           "passed": true,
           "name": "3-Minute Hold Guard",
-          "detail": "LOCKED: -6318s / 180s elapsed",
+          "detail": "LOCKED: -6258s / 180s elapsed",
           "can_close": false
         },
         "news_filter": {
@@ -21,17 +21,17 @@
         "atlas_protector": {
           "passed": true,
           "name": "Atlas Protector (Floating DD < 2%)",
-          "detail": "Floating PnL: $+79.44 (Limit: -$200.00)"
+          "detail": "Floating PnL: $+74.08 (Limit: -$200.00)"
         },
         "daily_circuit_breaker": {
           "passed": true,
           "name": "Daily Circuit Breaker (Max 2 Trades)",
-          "detail": "1/2 Trades | 0/2 Losses | Daily PnL: $+0.00 | Since reset: $+79.23 of -$350.00"
+          "detail": "1/2 Trades | 0/2 Losses | Daily PnL: $+0.00 | Since reset: $+73.87 of -$350.00"
         },
         "loss_floor": {
           "passed": true,
           "name": "Max Drawdown Floor ($9,000.00)",
-          "detail": "Equity: $9,567.79 (Safety Cushion: $567.79)"
+          "detail": "Equity: $9,562.43 (Safety Cushion: $562.43)"
         },
         "anti_martingale": {
           "passed": true,
@@ -54,50 +54,50 @@
         "server": "FTMO-Server4",
         "ping": "32 ms",
         "refresh_interval_sec": 20,
-        "last_signal_eval": "bar 12-04 05:15: SELL"
+        "last_signal_eval": "bar 12-04 05:30: no signal: lower wick too big | close=3651.70 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3665.37 ema50=3713.61 ema200=3687.26"
       },
       "account": {
         "login": 540338873,
         "name": "$10k FTMO Challenge 2-Step",
         "balance": 9488.35,
-        "equity": 9567.79,
+        "equity": 9562.43,
         "currency": "USD",
         "phase": "FTMO 2-Step 10K",
         "initial_balance": 10000.0,
         "target_amount": 11000.0,
-        "distance_to_target": 1432.21,
+        "distance_to_target": 1437.57,
         "progress_pct": 0,
         "max_loss_floor": 9000.0,
-        "safety_buffer": 567.79,
+        "safety_buffer": 562.43,
         "daily_trades_used": 1,
         "max_daily_trades": 2,
         "daily_losses_used": 0,
-        "daily_drawdown_risk": "1.10% per trade"
+        "daily_drawdown_risk": "1.06% per trade"
       },
       "market": {
         "symbol": "XAUUSD",
-        "bid": 3651.44,
-        "ask": 3651.96,
+        "bid": 3652.11,
+        "ask": 3652.63,
         "spread": 0.52,
-        "atr14": 10.04,
+        "atr14": 9.62,
         "vah": 3749.82,
         "val": 3665.71,
         "poc": 3707.76,
-        "dist_to_vah": 98.38,
-        "dist_to_val": -14.27,
-        "ema50": 3713.6,
-        "ema200": 3687.64,
+        "dist_to_vah": 97.71,
+        "dist_to_val": -13.6,
+        "ema50": 3711.2,
+        "ema200": 3686.91,
         "regime": "STRONG BEARISH"
       },
       "session": {
         "active": true,
-        "status_label": "UTC 05:44",
+        "status_label": "UTC 05:45",
         "current_hour_utc": 5,
-        "current_min_utc": 44
+        "current_min_utc": 45
       },
       "execution": {
         "armed_lot_size": "0.07 Lots",
-        "armed_risk_dollars": "$105.38 (1.10% Equity)",
+        "armed_risk_dollars": "$101.06 (1.06% Equity)",
         "armed_target_profit": "1:2.0 R:R",
         "open_positions": [
           {
@@ -106,15 +106,15 @@
             "type": "SELL",
             "volume": 0.08,
             "open_price": 3661.89,
-            "current_price": 3651.96,
+            "current_price": 3652.63,
             "sl": 3675.34,
             "tp": 3635.56,
-            "profit": 79.44,
+            "profit": 74.08,
             "time": 1796369416
           }
         ],
         "active_trade_count": 1,
-        "floating_pnl": 79.44,
+        "floating_pnl": 74.08,
         "live_logs": [
           "[2026-11-27 05:30:20 UTC] [FTMO] ORDER EXECUTED 2026-11-27T05:30:19.862001+00:00 BUY 0.07L XAUUSD @ 0.0 SL 3649.22 TP 3689.62 ticket 187219997 risk $94.26 (0.94%)",
           "[2026-11-27 05:37:20 UTC] [FTMO] CLOSED #187219997 BUY 0.07L 3662.7 -> 3649.07 P/L $-95.77 held 7m",
@@ -302,13 +302,6 @@
         "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)"
       ],
       "candles": [
-        {
-          "time": 1796287500,
-          "open": 3655.91,
-          "high": 3658.1,
-          "low": 3651.12,
-          "close": 3652.42
-        },
         {
           "time": 1796288400,
           "open": 3652.4,
@@ -860,14 +853,17 @@
           "open": 3665.08,
           "high": 3666.64,
           "low": 3645.33,
-          "close": 3651.44
+          "close": 3651.7
+        },
+        {
+          "time": 1796363100,
+          "open": 3652.14,
+          "high": 3654.52,
+          "low": 3652.04,
+          "close": 3652.11
         }
       ],
       "ema50_series": [
-        {
-          "time": 1796287500,
-          "value": 3657.09
-        },
         {
           "time": 1796288400,
           "value": 3657.13
@@ -890,11 +886,11 @@
         },
         {
           "time": 1796292900,
-          "value": 3664.09
+          "value": 3664.08
         },
         {
           "time": 1796293800,
-          "value": 3666.41
+          "value": 3666.4
         },
         {
           "time": 1796294700,
@@ -910,7 +906,7 @@
         },
         {
           "time": 1796297400,
-          "value": 3676.78
+          "value": 3676.77
         },
         {
           "time": 1796298300,
@@ -1182,336 +1178,340 @@
         },
         {
           "time": 1796362200,
-          "value": 3713.6
+          "value": 3713.61
+        },
+        {
+          "time": 1796363100,
+          "value": 3711.2
         }
       ],
       "ema200_series": [
         {
-          "time": 1796287500,
-          "value": 3638.79
-        },
-        {
           "time": 1796288400,
-          "value": 3638.98
+          "value": 3638.15
         },
         {
           "time": 1796289300,
-          "value": 3639.25
+          "value": 3638.42
         },
         {
           "time": 1796290200,
-          "value": 3639.6
+          "value": 3638.79
         },
         {
           "time": 1796291100,
-          "value": 3640.19
+          "value": 3639.39
         },
         {
           "time": 1796292000,
-          "value": 3640.94
+          "value": 3640.14
         },
         {
           "time": 1796292900,
-          "value": 3641.7
+          "value": 3640.91
         },
         {
           "time": 1796293800,
-          "value": 3642.51
+          "value": 3641.73
         },
         {
           "time": 1796294700,
-          "value": 3643.43
+          "value": 3642.66
         },
         {
           "time": 1796295600,
-          "value": 3644.41
+          "value": 3643.64
         },
         {
           "time": 1796296500,
-          "value": 3645.32
+          "value": 3644.56
         },
         {
           "time": 1796297400,
-          "value": 3646.2
+          "value": 3645.44
         },
         {
           "time": 1796298300,
-          "value": 3647.1
+          "value": 3646.36
         },
         {
           "time": 1796299200,
-          "value": 3647.91
+          "value": 3647.17
         },
         {
           "time": 1796300100,
-          "value": 3648.92
+          "value": 3648.19
         },
         {
           "time": 1796301000,
-          "value": 3649.96
+          "value": 3649.24
         },
         {
           "time": 1796301900,
-          "value": 3651.0
+          "value": 3650.28
         },
         {
           "time": 1796302800,
-          "value": 3652.21
+          "value": 3651.5
         },
         {
           "time": 1796303700,
-          "value": 3653.37
+          "value": 3652.67
         },
         {
           "time": 1796304600,
-          "value": 3654.44
+          "value": 3653.75
         },
         {
           "time": 1796305500,
-          "value": 3655.39
+          "value": 3654.7
         },
         {
           "time": 1796306400,
-          "value": 3656.25
+          "value": 3655.57
         },
         {
           "time": 1796307300,
-          "value": 3657.19
+          "value": 3656.51
         },
         {
           "time": 1796308200,
-          "value": 3658.19
+          "value": 3657.52
         },
         {
           "time": 1796309100,
-          "value": 3659.21
+          "value": 3658.55
         },
         {
           "time": 1796310000,
-          "value": 3660.29
+          "value": 3659.64
         },
         {
           "time": 1796310900,
-          "value": 3661.3
+          "value": 3660.66
         },
         {
           "time": 1796311800,
-          "value": 3662.32
+          "value": 3661.68
         },
         {
           "time": 1796312700,
-          "value": 3663.19
+          "value": 3662.56
         },
         {
           "time": 1796313600,
-          "value": 3664.14
+          "value": 3663.51
         },
         {
           "time": 1796314500,
-          "value": 3665.01
+          "value": 3664.39
         },
         {
           "time": 1796315400,
-          "value": 3665.78
+          "value": 3665.16
         },
         {
           "time": 1796316300,
-          "value": 3666.5
+          "value": 3665.89
         },
         {
           "time": 1796317200,
-          "value": 3667.28
+          "value": 3666.67
         },
         {
           "time": 1796318100,
-          "value": 3668.02
+          "value": 3667.42
         },
         {
           "time": 1796319000,
-          "value": 3668.82
+          "value": 3668.23
         },
         {
           "time": 1796319900,
-          "value": 3669.64
+          "value": 3669.05
         },
         {
           "time": 1796320800,
-          "value": 3670.37
+          "value": 3669.79
         },
         {
           "time": 1796321700,
-          "value": 3671.13
+          "value": 3670.55
         },
         {
           "time": 1796322600,
-          "value": 3671.95
+          "value": 3671.38
         },
         {
           "time": 1796323500,
-          "value": 3672.78
+          "value": 3672.22
         },
         {
           "time": 1796324400,
-          "value": 3673.65
+          "value": 3673.09
         },
         {
           "time": 1796325300,
-          "value": 3674.47
+          "value": 3673.91
         },
         {
           "time": 1796326200,
-          "value": 3675.34
+          "value": 3674.79
         },
         {
           "time": 1796327100,
-          "value": 3676.15
+          "value": 3675.61
         },
         {
           "time": 1796328000,
-          "value": 3676.93
+          "value": 3676.4
         },
         {
           "time": 1796328900,
-          "value": 3677.65
+          "value": 3677.12
         },
         {
           "time": 1796329800,
-          "value": 3678.36
+          "value": 3677.83
         },
         {
           "time": 1796330700,
-          "value": 3678.99
+          "value": 3678.47
         },
         {
           "time": 1796331600,
-          "value": 3679.58
+          "value": 3679.07
         },
         {
           "time": 1796332500,
-          "value": 3680.17
+          "value": 3679.66
         },
         {
           "time": 1796333400,
-          "value": 3680.67
+          "value": 3680.17
         },
         {
           "time": 1796334300,
-          "value": 3681.19
+          "value": 3680.69
         },
         {
           "time": 1796338800,
-          "value": 3681.67
+          "value": 3681.18
         },
         {
           "time": 1796339700,
-          "value": 3682.18
+          "value": 3681.69
         },
         {
           "time": 1796340600,
-          "value": 3682.63
+          "value": 3682.14
         },
         {
           "time": 1796341500,
-          "value": 3683.08
+          "value": 3682.6
         },
         {
           "time": 1796342400,
-          "value": 3683.62
+          "value": 3683.15
         },
         {
           "time": 1796343300,
-          "value": 3684.13
+          "value": 3683.66
         },
         {
           "time": 1796344200,
-          "value": 3684.64
+          "value": 3684.18
         },
         {
           "time": 1796345100,
-          "value": 3685.21
+          "value": 3684.75
         },
         {
           "time": 1796346000,
-          "value": 3685.76
+          "value": 3685.3
         },
         {
           "time": 1796346900,
-          "value": 3686.34
+          "value": 3685.89
         },
         {
           "time": 1796347800,
-          "value": 3686.82
+          "value": 3686.37
         },
         {
           "time": 1796348700,
-          "value": 3687.28
+          "value": 3686.84
         },
         {
           "time": 1796349600,
-          "value": 3687.67
+          "value": 3687.24
         },
         {
           "time": 1796350500,
-          "value": 3688.01
+          "value": 3687.57
         },
         {
           "time": 1796351400,
-          "value": 3688.2
+          "value": 3687.77
         },
         {
           "time": 1796352300,
-          "value": 3688.29
+          "value": 3687.87
         },
         {
           "time": 1796353200,
-          "value": 3688.44
+          "value": 3688.02
         },
         {
           "time": 1796354100,
-          "value": 3688.51
+          "value": 3688.09
         },
         {
           "time": 1796355000,
-          "value": 3688.55
+          "value": 3688.14
         },
         {
           "time": 1796355900,
-          "value": 3688.57
+          "value": 3688.16
         },
         {
           "time": 1796356800,
-          "value": 3688.58
+          "value": 3688.18
         },
         {
           "time": 1796357700,
-          "value": 3688.6
+          "value": 3688.2
         },
         {
           "time": 1796358600,
-          "value": 3688.56
+          "value": 3688.17
         },
         {
           "time": 1796359500,
-          "value": 3688.41
+          "value": 3688.02
         },
         {
           "time": 1796360400,
-          "value": 3688.23
+          "value": 3687.84
         },
         {
           "time": 1796361300,
-          "value": 3688.01
+          "value": 3687.62
         },
         {
           "time": 1796362200,
-          "value": 3687.64
+          "value": 3687.26
+        },
+        {
+          "time": 1796363100,
+          "value": 3686.91
         }
       ],
-      "state_age_sec": 18,
+      "state_age_sec": 0,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-04T05:44:57.811191+00:00",
-        "heartbeat_epoch": 1796363097.811191,
+        "heartbeat_utc": "2026-12-04T05:45:57.888838+00:00",
+        "heartbeat_epoch": 1796363157.8888383,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": true,
         "terminal_autotrading": true,
@@ -1519,17 +1519,16 @@
         "account_trade_allowed": true,
         "login": 540338873,
         "server": "FTMO-Server4",
-        "equity": 9567.79,
+        "equity": 9562.43,
         "consecutive_failures": 0,
         "last_error": null,
-        "last_signal_eval": "bar 12-04 05:15: SELL",
+        "last_signal_eval": "bar 12-04 05:30: no signal: lower wick too big | close=3651.70 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3665.37 ema50=3713.61 ema200=3687.26",
         "last_order": "2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
         "market_data_ok": true,
         "stage": "waiting_next_bar",
         "can_trade": true
       },
       "bot_logs": [
-        "[2026-12-04 01:00:18 UTC] [FTMO] EVAL bar 12-04 00:45: no signal: below VAH, no 20-bar high break, upper wick too big | close=3741.58 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.60 ema200=3686.27",
         "[2026-12-04 01:15:19 UTC] [FTMO] EVAL bar 12-04 01:00: no signal: below VAH, no 20-bar high break, upper wick too big | close=3740.21 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.82 ema200=3686.68",
         "[2026-12-04 01:30:00 UTC] [FTMO] EVAL bar 12-04 01:15: no signal: below VAH, no 20-bar high break | close=3744.13 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.18 ema200=3687.09",
         "[2026-12-04 01:45:01 UTC] [FTMO] EVAL bar 12-04 01:30: no signal: no trend regime | close=3734.49 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.16 ema200=3687.47",
@@ -1548,7 +1547,8 @@
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
         "[2026-12-04 05:30:16 UTC] [FTMO] EVAL bar 12-04 05:15: SELL",
-        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)"
+        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
+        "[2026-12-04 05:45:17 UTC] [FTMO] EVAL bar 12-04 05:30: no signal: lower wick too big | close=3651.70 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3665.37 ema50=3713.61 ema200=3687.26"
       ]
     },
     "exness": {
@@ -3086,7 +3086,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 651130,
+      "state_age_sec": 651172,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3109,7 +3109,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-04 01:00:18 UTC] [FTMO] EVAL bar 12-04 00:45: no signal: below VAH, no 20-bar high break, upper wick too big | close=3741.58 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.60 ema200=3686.27",
         "[2026-12-04 01:15:19 UTC] [FTMO] EVAL bar 12-04 01:00: no signal: below VAH, no 20-bar high break, upper wick too big | close=3740.21 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.82 ema200=3686.68",
         "[2026-12-04 01:30:00 UTC] [FTMO] EVAL bar 12-04 01:15: no signal: below VAH, no 20-bar high break | close=3744.13 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.18 ema200=3687.09",
         "[2026-12-04 01:45:01 UTC] [FTMO] EVAL bar 12-04 01:30: no signal: no trend regime | close=3734.49 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.16 ema200=3687.47",
@@ -3128,7 +3127,8 @@
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
         "[2026-12-04 05:30:16 UTC] [FTMO] EVAL bar 12-04 05:15: SELL",
-        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)"
+        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
+        "[2026-12-04 05:45:17 UTC] [FTMO] EVAL bar 12-04 05:30: no signal: lower wick too big | close=3651.70 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3665.37 ema50=3713.61 ema200=3687.26"
       ]
     },
     "phase1": {
@@ -4750,7 +4750,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 651124,
+      "state_age_sec": 651166,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4773,7 +4773,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-04 01:00:18 UTC] [FTMO] EVAL bar 12-04 00:45: no signal: below VAH, no 20-bar high break, upper wick too big | close=3741.58 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.60 ema200=3686.27",
         "[2026-12-04 01:15:19 UTC] [FTMO] EVAL bar 12-04 01:00: no signal: below VAH, no 20-bar high break, upper wick too big | close=3740.21 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.82 ema200=3686.68",
         "[2026-12-04 01:30:00 UTC] [FTMO] EVAL bar 12-04 01:15: no signal: below VAH, no 20-bar high break | close=3744.13 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.18 ema200=3687.09",
         "[2026-12-04 01:45:01 UTC] [FTMO] EVAL bar 12-04 01:30: no signal: no trend regime | close=3734.49 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.16 ema200=3687.47",
@@ -4792,7 +4791,8 @@
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
         "[2026-12-04 05:30:16 UTC] [FTMO] EVAL bar 12-04 05:15: SELL",
-        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)"
+        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
+        "[2026-12-04 05:45:17 UTC] [FTMO] EVAL bar 12-04 05:30: no signal: lower wick too big | close=3651.70 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3665.37 ema50=3713.61 ema200=3687.26"
       ]
     },
     "competition": {
@@ -6404,7 +6404,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 651131,
+      "state_age_sec": 651173,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6427,7 +6427,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-04 01:00:18 UTC] [FTMO] EVAL bar 12-04 00:45: no signal: below VAH, no 20-bar high break, upper wick too big | close=3741.58 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.60 ema200=3686.27",
         "[2026-12-04 01:15:19 UTC] [FTMO] EVAL bar 12-04 01:00: no signal: below VAH, no 20-bar high break, upper wick too big | close=3740.21 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3734.82 ema200=3686.68",
         "[2026-12-04 01:30:00 UTC] [FTMO] EVAL bar 12-04 01:15: no signal: below VAH, no 20-bar high break | close=3744.13 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.18 ema200=3687.09",
         "[2026-12-04 01:45:01 UTC] [FTMO] EVAL bar 12-04 01:30: no signal: no trend regime | close=3734.49 VAH=3749.82 VAL=3665.71 hh20=3766.14 ll20=3726.29 ema50=3735.16 ema200=3687.47",
@@ -6446,7 +6445,8 @@
         "[2026-12-04 05:00:14 UTC] [FTMO] EVAL bar 12-04 04:45: no signal: above VAL | close=3673.44 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3682.38 ema50=3720.16 ema200=3688.90",
         "[2026-12-04 05:15:15 UTC] [FTMO] EVAL bar 12-04 05:00: no signal: above VAL, lower wick too big | close=3670.28 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3673.18 ema50=3718.20 ema200=3688.60",
         "[2026-12-04 05:30:16 UTC] [FTMO] EVAL bar 12-04 05:15: SELL",
-        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)"
+        "[2026-12-04 05:30:16 UTC] [FTMO] ORDER EXECUTED 2026-12-04T05:30:16.614308+00:00 SELL 0.08L XAUUSD @ 0.0 SL 3675.34 TP 3635.56 ticket 189655912 risk $106.07 (1.12%)",
+        "[2026-12-04 05:45:17 UTC] [FTMO] EVAL bar 12-04 05:30: no signal: lower wick too big | close=3651.70 VAH=3749.82 VAL=3665.71 hh20=3753.98 ll20=3665.37 ema50=3713.61 ema200=3687.26"
       ]
     }
   }
