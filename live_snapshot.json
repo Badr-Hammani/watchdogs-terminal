@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10 22:01:54 UTC",
+  "updated_at": "2026-12-10 22:02:36 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "22:01:45 UTC",
-      "generated_epoch": 1796940105.1312768,
+      "timestamp": "22:02:05 UTC",
+      "generated_epoch": 1796940125.1462655,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
@@ -91,9 +91,9 @@
       },
       "session": {
         "active": false,
-        "status_label": "UTC 22:01",
+        "status_label": "UTC 22:02",
         "current_hour_utc": 22,
-        "current_min_utc": 1
+        "current_min_utc": 2
       },
       "execution": {
         "armed_lot_size": "0.08 Lots",
@@ -1582,30 +1582,28 @@
           "value": 3762.83
         }
       ],
-      "state_age_sec": 8,
+      "state_age_sec": 31,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-10T22:01:45.131276+00:00",
-        "heartbeat_epoch": 1796940105.1312768,
+        "heartbeat_utc": "2026-12-10T22:02:29.031985+00:00",
+        "heartbeat_epoch": 1796940149.031985,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
-        "connected": true,
-        "terminal_autotrading": true,
-        "api_trading_enabled": true,
-        "account_trade_allowed": true,
-        "login": 540338873,
-        "server": "FTMO-Server4",
-        "equity": 9294.23,
-        "consecutive_failures": 0,
-        "last_error": null,
+        "connected": false,
+        "terminal_autotrading": false,
+        "api_trading_enabled": false,
+        "account_trade_allowed": false,
+        "login": null,
+        "server": null,
+        "equity": null,
+        "consecutive_failures": 1,
+        "last_error": "initialize failed: (-6, 'Terminal: Authorization failed')",
         "last_signal_eval": "bar 12-10 21:30: off-session (bar hour 21:00 UTC)",
         "last_order": "2026-12-09T02:45:06.034509+00:00 SELL 0.06L XAUUSD @ 0.0 SL 3753.64 TP 3705.91 ticket 190972689 risk $95.47 (1.02%)",
         "market_data_ok": true,
-        "stage": "waiting_next_bar",
-        "can_trade": true
+        "stage": "connect",
+        "can_trade": false
       },
       "bot_logs": [
-        "[2026-12-10 17:00:03 UTC] [FTMO] EVAL bar 12-10 16:45: no signal: no 20-bar low break, lower wick too big | close=3735.90 VAH=3826.78 VAL=3744.92 hh20=3829.34 ll20=3725.46 ema50=3769.69 ema200=3776.27",
-        "[2026-12-10 17:15:04 UTC] [FTMO] EVAL bar 12-10 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:30:05 UTC] [FTMO] EVAL bar 12-10 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:45:06 UTC] [FTMO] EVAL bar 12-10 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 18:00:07 UTC] [FTMO] EVAL bar 12-10 17:45: off-session (bar hour 17:00 UTC)",
@@ -1623,7 +1621,9 @@
         "[2026-12-10 21:00:19 UTC] [FTMO] EVAL bar 12-10 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-10 21:15:00 UTC] [FTMO] EVAL bar 12-10 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-10 21:30:02 UTC] [FTMO] EVAL bar 12-10 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-10 22:02:25 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-10 22:02:29 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     },
     "exness": {
@@ -1671,7 +1671,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (20468 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (20469 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3161,7 +3161,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 1228128,
+      "state_age_sec": 1228171,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3184,8 +3184,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-10 17:00:03 UTC] [FTMO] EVAL bar 12-10 16:45: no signal: no 20-bar low break, lower wick too big | close=3735.90 VAH=3826.78 VAL=3744.92 hh20=3829.34 ll20=3725.46 ema50=3769.69 ema200=3776.27",
-        "[2026-12-10 17:15:04 UTC] [FTMO] EVAL bar 12-10 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:30:05 UTC] [FTMO] EVAL bar 12-10 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:45:06 UTC] [FTMO] EVAL bar 12-10 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 18:00:07 UTC] [FTMO] EVAL bar 12-10 17:45: off-session (bar hour 17:00 UTC)",
@@ -3203,7 +3201,9 @@
         "[2026-12-10 21:00:19 UTC] [FTMO] EVAL bar 12-10 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-10 21:15:00 UTC] [FTMO] EVAL bar 12-10 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-10 21:30:02 UTC] [FTMO] EVAL bar 12-10 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-10 22:02:25 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-10 22:02:29 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     },
     "phase1": {
@@ -3251,7 +3251,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (20468 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (20469 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4825,7 +4825,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 1228122,
+      "state_age_sec": 1228165,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4848,8 +4848,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-10 17:00:03 UTC] [FTMO] EVAL bar 12-10 16:45: no signal: no 20-bar low break, lower wick too big | close=3735.90 VAH=3826.78 VAL=3744.92 hh20=3829.34 ll20=3725.46 ema50=3769.69 ema200=3776.27",
-        "[2026-12-10 17:15:04 UTC] [FTMO] EVAL bar 12-10 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:30:05 UTC] [FTMO] EVAL bar 12-10 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:45:06 UTC] [FTMO] EVAL bar 12-10 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 18:00:07 UTC] [FTMO] EVAL bar 12-10 17:45: off-session (bar hour 17:00 UTC)",
@@ -4867,7 +4865,9 @@
         "[2026-12-10 21:00:19 UTC] [FTMO] EVAL bar 12-10 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-10 21:15:00 UTC] [FTMO] EVAL bar 12-10 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-10 21:30:02 UTC] [FTMO] EVAL bar 12-10 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-10 22:02:25 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-10 22:02:29 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     },
     "competition": {
@@ -4915,7 +4915,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (20468 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (20469 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6479,7 +6479,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 1228129,
+      "state_age_sec": 1228172,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6502,8 +6502,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-10 17:00:03 UTC] [FTMO] EVAL bar 12-10 16:45: no signal: no 20-bar low break, lower wick too big | close=3735.90 VAH=3826.78 VAL=3744.92 hh20=3829.34 ll20=3725.46 ema50=3769.69 ema200=3776.27",
-        "[2026-12-10 17:15:04 UTC] [FTMO] EVAL bar 12-10 17:00: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:30:05 UTC] [FTMO] EVAL bar 12-10 17:15: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 17:45:06 UTC] [FTMO] EVAL bar 12-10 17:30: off-session (bar hour 17:00 UTC)",
         "[2026-12-10 18:00:07 UTC] [FTMO] EVAL bar 12-10 17:45: off-session (bar hour 17:00 UTC)",
@@ -6521,7 +6519,9 @@
         "[2026-12-10 21:00:19 UTC] [FTMO] EVAL bar 12-10 20:45: off-session (bar hour 20:00 UTC)",
         "[2026-12-10 21:15:00 UTC] [FTMO] EVAL bar 12-10 21:00: off-session (bar hour 21:00 UTC)",
         "[2026-12-10 21:30:02 UTC] [FTMO] EVAL bar 12-10 21:15: off-session (bar hour 21:00 UTC)",
-        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)"
+        "[2026-12-10 21:45:04 UTC] [FTMO] EVAL bar 12-10 21:30: off-session (bar hour 21:00 UTC)",
+        "[2026-12-10 22:02:25 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
+        "[2026-12-10 22:02:29 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
       ]
     }
   }
