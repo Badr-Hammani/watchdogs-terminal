@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 20:00:04 UTC",
+  "updated_at": "2026-12-18 20:00:46 UTC",
   "primary_url": "https://bloomberg-preston-equipped-golf.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "19:59:48 UTC",
-      "generated_epoch": 1797623988.4723952,
+      "timestamp": "20:00:28 UTC",
+      "generated_epoch": 1797624028.534011,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
@@ -39,13 +39,13 @@
           "detail": "0/1 Open Positions (Grid/Martingale Strictly Disabled)"
         },
         "weekend_filter": {
-          "passed": true,
+          "passed": false,
           "name": "Weekend Gap Protection",
-          "detail": "Market Open"
+          "detail": "Weekend Holding Protection Window"
         }
       },
-      "all_rules_passed": true,
-      "rules_block_reason": null,
+      "all_rules_passed": false,
+      "rules_block_reason": "Weekend Window: Holding protection active",
       "watchdog": {
         "status": "ONLINE & ARMED",
         "connected": true,
@@ -54,7 +54,7 @@
         "server": "FTMO-Server4",
         "ping": "32 ms",
         "refresh_interval_sec": 20,
-        "last_signal_eval": "bar 12-18 19:30: off-session (bar hour 19:00 UTC)"
+        "last_signal_eval": "bar 12-18 19:45: off-session (bar hour 19:00 UTC)"
       },
       "account": {
         "login": 540338873,
@@ -72,32 +72,32 @@
         "daily_trades_used": 0,
         "max_daily_trades": 2,
         "daily_losses_used": 0,
-        "daily_drawdown_risk": "1.11% per trade"
+        "daily_drawdown_risk": "1.13% per trade"
       },
       "market": {
         "symbol": "XAUUSD",
-        "bid": 3654.88,
-        "ask": 3655.35,
+        "bid": 3654.75,
+        "ask": 3655.22,
         "spread": 0.47,
-        "atr14": 5.67,
+        "atr14": 5.3,
         "vah": 3705.84,
         "val": 3666.17,
         "poc": 3686.0,
-        "dist_to_vah": 50.96,
-        "dist_to_val": -11.29,
+        "dist_to_vah": 51.09,
+        "dist_to_val": -11.42,
         "ema50": 3654.47,
-        "ema200": 3667.98,
+        "ema200": 3668.18,
         "regime": "CONSOLIDATION"
       },
       "session": {
         "active": false,
-        "status_label": "UTC 19:59",
-        "current_hour_utc": 19,
-        "current_min_utc": 59
+        "status_label": "UTC 20:00",
+        "current_hour_utc": 20,
+        "current_min_utc": 0
       },
       "execution": {
-        "armed_lot_size": "0.12 Lots",
-        "armed_risk_dollars": "$102.02 (1.11% Equity)",
+        "armed_lot_size": "0.13 Lots",
+        "armed_risk_dollars": "$103.41 (1.13% Equity)",
         "armed_target_profit": "1:2.0 R:R",
         "open_positions": [],
         "active_trade_count": 0,
@@ -420,13 +420,6 @@
         "[2026-12-18 14:45:00 UTC] [FTMO] SIGNAL SELL BLOCKED: FTMO floor guard: a stop-out would leave equity $9,066.06 vs floor $9,000.00"
       ],
       "candles": [
-        {
-          "time": 1797552000,
-          "open": 3690.42,
-          "high": 3694.55,
-          "low": 3687.42,
-          "close": 3687.65
-        },
         {
           "time": 1797552900,
           "open": 3687.59,
@@ -978,14 +971,17 @@
           "open": 3654.92,
           "high": 3655.34,
           "low": 3652.06,
-          "close": 3654.88
+          "close": 3654.58
+        },
+        {
+          "time": 1797624000,
+          "open": 3654.56,
+          "high": 3654.89,
+          "low": 3653.85,
+          "close": 3654.75
         }
       ],
       "ema50_series": [
-        {
-          "time": 1797552000,
-          "value": 3691.15
-        },
         {
           "time": 1797552900,
           "value": 3690.99
@@ -1032,7 +1028,7 @@
         },
         {
           "time": 1797562800,
-          "value": 3691.86
+          "value": 3691.87
         },
         {
           "time": 1797563700,
@@ -1300,336 +1296,340 @@
         },
         {
           "time": 1797623100,
+          "value": 3654.46
+        },
+        {
+          "time": 1797624000,
           "value": 3654.47
         }
       ],
       "ema200_series": [
         {
-          "time": 1797552000,
-          "value": 3678.58
-        },
-        {
           "time": 1797552900,
-          "value": 3678.67
+          "value": 3679.42
         },
         {
           "time": 1797553800,
-          "value": 3678.78
+          "value": 3679.52
         },
         {
           "time": 1797554700,
-          "value": 3678.99
+          "value": 3679.72
         },
         {
           "time": 1797555600,
-          "value": 3679.17
+          "value": 3679.9
         },
         {
           "time": 1797556500,
-          "value": 3679.45
+          "value": 3680.17
         },
         {
           "time": 1797557400,
-          "value": 3679.74
+          "value": 3680.46
         },
         {
           "time": 1797558300,
-          "value": 3679.99
+          "value": 3680.7
         },
         {
           "time": 1797559200,
-          "value": 3680.16
+          "value": 3680.87
         },
         {
           "time": 1797560100,
-          "value": 3680.28
+          "value": 3680.97
         },
         {
           "time": 1797561000,
-          "value": 3680.31
+          "value": 3680.99
         },
         {
           "time": 1797561900,
-          "value": 3680.3
+          "value": 3680.98
         },
         {
           "time": 1797562800,
-          "value": 3680.28
+          "value": 3680.95
         },
         {
           "time": 1797563700,
-          "value": 3680.25
+          "value": 3680.91
         },
         {
           "time": 1797564600,
-          "value": 3680.22
+          "value": 3680.88
         },
         {
           "time": 1797565500,
-          "value": 3680.19
+          "value": 3680.85
         },
         {
           "time": 1797566400,
-          "value": 3680.15
+          "value": 3680.8
         },
         {
           "time": 1797567300,
-          "value": 3680.06
+          "value": 3680.7
         },
         {
           "time": 1797568200,
-          "value": 3679.99
+          "value": 3680.63
         },
         {
           "time": 1797569100,
-          "value": 3679.92
+          "value": 3680.55
         },
         {
           "time": 1797570000,
-          "value": 3679.87
+          "value": 3680.49
         },
         {
           "time": 1797570900,
-          "value": 3679.82
+          "value": 3680.44
         },
         {
           "time": 1797571800,
-          "value": 3679.77
+          "value": 3680.38
         },
         {
           "time": 1797572700,
-          "value": 3679.69
+          "value": 3680.3
         },
         {
           "time": 1797573600,
-          "value": 3679.64
+          "value": 3680.24
         },
         {
           "time": 1797574500,
-          "value": 3679.57
+          "value": 3680.16
         },
         {
           "time": 1797575400,
-          "value": 3679.51
+          "value": 3680.1
         },
         {
           "time": 1797576300,
-          "value": 3679.44
+          "value": 3680.02
         },
         {
           "time": 1797577200,
-          "value": 3679.36
+          "value": 3679.93
         },
         {
           "time": 1797578100,
-          "value": 3679.28
+          "value": 3679.84
         },
         {
           "time": 1797579000,
-          "value": 3679.16
+          "value": 3679.72
         },
         {
           "time": 1797579900,
-          "value": 3679.06
+          "value": 3679.62
         },
         {
           "time": 1797580800,
-          "value": 3678.98
+          "value": 3679.53
         },
         {
           "time": 1797581700,
-          "value": 3678.9
+          "value": 3679.45
         },
         {
           "time": 1797582600,
-          "value": 3678.8
+          "value": 3679.34
         },
         {
           "time": 1797583500,
-          "value": 3678.67
+          "value": 3679.2
         },
         {
           "time": 1797584400,
-          "value": 3678.45
+          "value": 3678.98
         },
         {
           "time": 1797585300,
-          "value": 3678.2
+          "value": 3678.72
         },
         {
           "time": 1797586200,
-          "value": 3677.92
+          "value": 3678.44
         },
         {
           "time": 1797587100,
-          "value": 3677.67
+          "value": 3678.19
         },
         {
           "time": 1797588000,
-          "value": 3677.36
+          "value": 3677.87
         },
         {
           "time": 1797588900,
-          "value": 3677.06
+          "value": 3677.57
         },
         {
           "time": 1797589800,
-          "value": 3676.77
+          "value": 3677.27
         },
         {
           "time": 1797590700,
-          "value": 3676.55
+          "value": 3677.04
         },
         {
           "time": 1797591600,
-          "value": 3676.28
+          "value": 3676.77
         },
         {
           "time": 1797592500,
-          "value": 3676.04
+          "value": 3676.52
         },
         {
           "time": 1797593400,
-          "value": 3675.78
+          "value": 3676.26
         },
         {
           "time": 1797594300,
-          "value": 3675.51
+          "value": 3675.99
         },
         {
           "time": 1797595200,
-          "value": 3675.31
+          "value": 3675.78
         },
         {
           "time": 1797596100,
-          "value": 3675.11
+          "value": 3675.57
         },
         {
           "time": 1797597000,
-          "value": 3674.94
+          "value": 3675.4
         },
         {
           "time": 1797597900,
-          "value": 3674.75
+          "value": 3675.2
         },
         {
           "time": 1797598800,
-          "value": 3674.57
+          "value": 3675.02
         },
         {
           "time": 1797599700,
-          "value": 3674.33
+          "value": 3674.78
         },
         {
           "time": 1797600600,
-          "value": 3674.03
+          "value": 3674.47
         },
         {
           "time": 1797601500,
-          "value": 3673.67
+          "value": 3674.11
         },
         {
           "time": 1797602400,
-          "value": 3673.32
+          "value": 3673.75
         },
         {
           "time": 1797603300,
-          "value": 3672.98
+          "value": 3673.41
         },
         {
           "time": 1797604200,
-          "value": 3672.55
+          "value": 3672.98
         },
         {
           "time": 1797605100,
-          "value": 3672.16
+          "value": 3672.58
         },
         {
           "time": 1797606000,
-          "value": 3671.76
+          "value": 3672.18
         },
         {
           "time": 1797606900,
-          "value": 3671.39
+          "value": 3671.8
         },
         {
           "time": 1797607800,
-          "value": 3670.99
+          "value": 3671.4
         },
         {
           "time": 1797608700,
-          "value": 3670.67
+          "value": 3671.07
         },
         {
           "time": 1797609600,
-          "value": 3670.38
+          "value": 3670.78
         },
         {
           "time": 1797610500,
-          "value": 3670.17
+          "value": 3670.57
         },
         {
           "time": 1797611400,
-          "value": 3669.93
+          "value": 3670.32
         },
         {
           "time": 1797612300,
-          "value": 3669.71
+          "value": 3670.1
         },
         {
           "time": 1797613200,
-          "value": 3669.5
+          "value": 3669.88
         },
         {
           "time": 1797614100,
-          "value": 3669.26
+          "value": 3669.64
         },
         {
           "time": 1797615000,
-          "value": 3669.13
+          "value": 3669.5
         },
         {
           "time": 1797615900,
-          "value": 3668.99
+          "value": 3669.36
         },
         {
           "time": 1797616800,
-          "value": 3668.89
+          "value": 3669.26
         },
         {
           "time": 1797617700,
-          "value": 3668.8
+          "value": 3669.17
         },
         {
           "time": 1797618600,
-          "value": 3668.68
+          "value": 3669.04
         },
         {
           "time": 1797619500,
-          "value": 3668.55
+          "value": 3668.91
         },
         {
           "time": 1797620400,
-          "value": 3668.41
+          "value": 3668.77
         },
         {
           "time": 1797621300,
-          "value": 3668.24
+          "value": 3668.59
         },
         {
           "time": 1797622200,
-          "value": 3668.11
+          "value": 3668.46
         },
         {
           "time": 1797623100,
-          "value": 3667.98
+          "value": 3668.32
+        },
+        {
+          "time": 1797624000,
+          "value": 3668.18
         }
       ],
-      "state_age_sec": 15,
+      "state_age_sec": 18,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-18T19:59:48.482975+00:00",
-        "heartbeat_epoch": 1797623988.4829755,
+        "heartbeat_utc": "2026-12-18T20:00:28.549752+00:00",
+        "heartbeat_epoch": 1797624028.549753,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": true,
         "terminal_autotrading": true,
@@ -1640,14 +1640,13 @@
         "equity": 9186.29,
         "consecutive_failures": 0,
         "last_error": null,
-        "last_signal_eval": "bar 12-18 19:30: off-session (bar hour 19:00 UTC)",
+        "last_signal_eval": "bar 12-18 19:45: off-session (bar hour 19:00 UTC)",
         "last_order": "2026-12-11T02:15:16.479906+00:00 SELL 0.06L XAUUSD @ 0.0 SL 3668.46 TP 3615.4 ticket 191855091 risk $106.12 (1.14%)",
         "market_data_ok": true,
         "stage": "waiting_next_bar",
         "can_trade": true
       },
       "bot_logs": [
-        "[2026-12-18 15:30:05 UTC] [FTMO] EVAL bar 12-18 15:15: no signal: no 20-bar low break | close=3634.49 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3657.63 ema200=3672.97",
         "[2026-12-18 15:45:06 UTC] [FTMO] EVAL bar 12-18 15:30: no signal: no 20-bar low break | close=3631.60 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3656.61 ema200=3672.53",
         "[2026-12-18 15:53:06 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-18 15:53:28 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,186.29 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
@@ -1666,7 +1665,8 @@
         "[2026-12-18 19:00:02 UTC] [FTMO] EVAL bar 12-18 18:45: off-session (bar hour 18:00 UTC)",
         "[2026-12-18 19:15:03 UTC] [FTMO] EVAL bar 12-18 19:00: off-session (bar hour 19:00 UTC)",
         "[2026-12-18 19:30:04 UTC] [FTMO] EVAL bar 12-18 19:15: off-session (bar hour 19:00 UTC)",
-        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)"
+        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)",
+        "[2026-12-18 20:00:08 UTC] [FTMO] EVAL bar 12-18 19:45: off-session (bar hour 19:00 UTC)"
       ]
     },
     "exness": {
@@ -1714,7 +1714,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (31866 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (31867 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3204,7 +3204,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 1912018,
+      "state_age_sec": 1912061,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3227,7 +3227,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-18 15:30:05 UTC] [FTMO] EVAL bar 12-18 15:15: no signal: no 20-bar low break | close=3634.49 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3657.63 ema200=3672.97",
         "[2026-12-18 15:45:06 UTC] [FTMO] EVAL bar 12-18 15:30: no signal: no 20-bar low break | close=3631.60 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3656.61 ema200=3672.53",
         "[2026-12-18 15:53:06 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-18 15:53:28 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,186.29 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
@@ -3246,7 +3245,8 @@
         "[2026-12-18 19:00:02 UTC] [FTMO] EVAL bar 12-18 18:45: off-session (bar hour 18:00 UTC)",
         "[2026-12-18 19:15:03 UTC] [FTMO] EVAL bar 12-18 19:00: off-session (bar hour 19:00 UTC)",
         "[2026-12-18 19:30:04 UTC] [FTMO] EVAL bar 12-18 19:15: off-session (bar hour 19:00 UTC)",
-        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)"
+        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)",
+        "[2026-12-18 20:00:08 UTC] [FTMO] EVAL bar 12-18 19:45: off-session (bar hour 19:00 UTC)"
       ]
     },
     "phase1": {
@@ -3294,7 +3294,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (31866 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (31867 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4868,7 +4868,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 1912013,
+      "state_age_sec": 1912055,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4891,7 +4891,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-18 15:30:05 UTC] [FTMO] EVAL bar 12-18 15:15: no signal: no 20-bar low break | close=3634.49 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3657.63 ema200=3672.97",
         "[2026-12-18 15:45:06 UTC] [FTMO] EVAL bar 12-18 15:30: no signal: no 20-bar low break | close=3631.60 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3656.61 ema200=3672.53",
         "[2026-12-18 15:53:06 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-18 15:53:28 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,186.29 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
@@ -4910,7 +4909,8 @@
         "[2026-12-18 19:00:02 UTC] [FTMO] EVAL bar 12-18 18:45: off-session (bar hour 18:00 UTC)",
         "[2026-12-18 19:15:03 UTC] [FTMO] EVAL bar 12-18 19:00: off-session (bar hour 19:00 UTC)",
         "[2026-12-18 19:30:04 UTC] [FTMO] EVAL bar 12-18 19:15: off-session (bar hour 19:00 UTC)",
-        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)"
+        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)",
+        "[2026-12-18 20:00:08 UTC] [FTMO] EVAL bar 12-18 19:45: off-session (bar hour 19:00 UTC)"
       ]
     },
     "competition": {
@@ -6522,7 +6522,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 1912020,
+      "state_age_sec": 1912062,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6545,7 +6545,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-18 15:30:05 UTC] [FTMO] EVAL bar 12-18 15:15: no signal: no 20-bar low break | close=3634.49 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3657.63 ema200=3672.97",
         "[2026-12-18 15:45:06 UTC] [FTMO] EVAL bar 12-18 15:30: no signal: no 20-bar low break | close=3631.60 VAH=3705.84 VAL=3666.17 hh20=3659.80 ll20=3627.77 ema50=3656.61 ema200=3672.53",
         "[2026-12-18 15:53:06 UTC] [FTMO] Connection lost ((1, 'Success')); reconnecting",
         "[2026-12-18 15:53:28 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,186.29 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
@@ -6564,7 +6563,8 @@
         "[2026-12-18 19:00:02 UTC] [FTMO] EVAL bar 12-18 18:45: off-session (bar hour 18:00 UTC)",
         "[2026-12-18 19:15:03 UTC] [FTMO] EVAL bar 12-18 19:00: off-session (bar hour 19:00 UTC)",
         "[2026-12-18 19:30:04 UTC] [FTMO] EVAL bar 12-18 19:15: off-session (bar hour 19:00 UTC)",
-        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)"
+        "[2026-12-18 19:45:05 UTC] [FTMO] EVAL bar 12-18 19:30: off-session (bar hour 19:00 UTC)",
+        "[2026-12-18 20:00:08 UTC] [FTMO] EVAL bar 12-18 19:45: off-session (bar hour 19:00 UTC)"
       ]
     }
   }
