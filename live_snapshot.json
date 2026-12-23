@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 16:02:41 UTC",
+  "updated_at": "2026-12-23 16:03:22 UTC",
   "primary_url": "https://city-symptoms-matter-ban.trycloudflare.com",
   "accounts": {
     "ftmo": {
-      "timestamp": "16:02:40 UTC",
-      "generated_epoch": 1798041760.7574909,
+      "timestamp": "16:03:21 UTC",
+      "generated_epoch": 1798041801.5032578,
       "account_type": "ftmo",
       "rules_audit": {
         "3m_hold": {
@@ -29,7 +29,7 @@
           "detail": "0/2 Trades | 0/2 Losses | Daily PnL: $+0.00 | Since reset: $-0.00 of -$350.00"
         },
         "loss_floor": {
-          "passed": false,
+          "passed": true,
           "name": "Max Drawdown Floor ($9,000.00)",
           "detail": "Equity: $9,087.61 (Safety Cushion: $87.61)"
         },
@@ -44,8 +44,8 @@
           "detail": "Market Open"
         }
       },
-      "all_rules_passed": false,
-      "rules_block_reason": "Approaching Max Loss Floor ($9,000.00)",
+      "all_rules_passed": true,
+      "rules_block_reason": null,
       "watchdog": {
         "status": "ONLINE & ARMED",
         "connected": true,
@@ -76,24 +76,24 @@
       },
       "market": {
         "symbol": "XAUUSD",
-        "bid": 3579.17,
-        "ask": 3579.63,
-        "spread": 0.46,
+        "bid": 3578.78,
+        "ask": 3579.23,
+        "spread": 0.45,
         "atr14": 9.59,
         "vah": 3615.63,
         "val": 3579.72,
         "poc": 3597.68,
-        "dist_to_vah": 36.46,
-        "dist_to_val": -0.55,
-        "ema50": 3593.96,
+        "dist_to_vah": 36.85,
+        "dist_to_val": -0.94,
+        "ema50": 3593.94,
         "ema200": 3606.15,
         "regime": "STRONG BEARISH"
       },
       "session": {
         "active": true,
-        "status_label": "UTC 16:02",
+        "status_label": "UTC 16:03",
         "current_hour_utc": 16,
-        "current_min_utc": 2
+        "current_min_utc": 3
       },
       "execution": {
         "armed_lot_size": "0.07 Lots",
@@ -993,7 +993,7 @@
           "open": 3578.53,
           "high": 3579.8,
           "low": 3578.36,
-          "close": 3579.17
+          "close": 3578.78
         }
       ],
       "ema50_series": [
@@ -1315,7 +1315,7 @@
         },
         {
           "time": 1798041600,
-          "value": 3593.96
+          "value": 3593.94
         }
       ],
       "ema200_series": [
@@ -1640,11 +1640,11 @@
           "value": 3606.15
         }
       ],
-      "state_age_sec": 0,
+      "state_age_sec": 1,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-23T16:02:40.771543+00:00",
-        "heartbeat_epoch": 1798041760.771543,
+        "heartbeat_utc": "2026-12-23T16:03:21.503257+00:00",
+        "heartbeat_epoch": 1798041801.5032578,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": true,
         "terminal_autotrading": true,
@@ -1656,16 +1656,12 @@
         "consecutive_failures": 0,
         "last_error": null,
         "last_signal_eval": "bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42",
-        "last_order": "2026-12-21T14:15:10.717598+00:00 SELL 0.11L XAUUSD @ 0.0 SL 3632.17 TP 3605.53 ticket 194450604 risk $97.70 (1.06%)",
+        "last_order": null,
         "market_data_ok": true,
         "stage": "waiting_next_bar",
         "can_trade": true
       },
       "bot_logs": [
-        "[2026-12-23 11:30:03 UTC] [FTMO] EVAL bar 12-23 11:15: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 11:45:04 UTC] [FTMO] EVAL bar 12-23 11:30: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:00:05 UTC] [FTMO] EVAL bar 12-23 11:45: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:15:06 UTC] [FTMO] EVAL bar 12-23 12:00: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:30:07 UTC] [FTMO] EVAL bar 12-23 12:15: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:45:08 UTC] [FTMO] EVAL bar 12-23 12:30: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 13:00:09 UTC] [FTMO] EVAL bar 12-23 12:45: off-session (bar hour 12:00 UTC)",
@@ -1681,7 +1677,11 @@
         "[2026-12-23 15:15:17 UTC] [FTMO] EVAL bar 12-23 15:00: no signal: no 20-bar low break | close=3575.97 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.83 ema50=3596.53 ema200=3607.40",
         "[2026-12-23 15:30:18 UTC] [FTMO] EVAL bar 12-23 15:15: no signal: no 20-bar low break, lower wick too big | close=3576.94 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.33 ema50=3595.77 ema200=3607.23",
         "[2026-12-23 15:45:19 UTC] [FTMO] EVAL bar 12-23 15:30: no signal: above VAL, no 20-bar low break | close=3581.90 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3568.29 ema50=3595.22 ema200=3606.64",
-        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
+        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42",
+        "[2026-12-23 16:03:00 UTC] [FTMO] ENGINE v2 START account=ftmo terminal=C:\\MT5\\ftmo\\terminal64.exe max_risk=2.0% auto_execute=True",
+        "[2026-12-23 16:03:00 UTC] [FTMO] credentials file found; connecting",
+        "[2026-12-23 16:03:01 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,087.61 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-23 16:03:01 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
       ]
     },
     "exness": {
@@ -1729,7 +1729,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (38829 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (38830 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3219,7 +3219,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 2329775,
+      "state_age_sec": 2329817,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3242,10 +3242,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-23 11:30:03 UTC] [FTMO] EVAL bar 12-23 11:15: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 11:45:04 UTC] [FTMO] EVAL bar 12-23 11:30: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:00:05 UTC] [FTMO] EVAL bar 12-23 11:45: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:15:06 UTC] [FTMO] EVAL bar 12-23 12:00: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:30:07 UTC] [FTMO] EVAL bar 12-23 12:15: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:45:08 UTC] [FTMO] EVAL bar 12-23 12:30: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 13:00:09 UTC] [FTMO] EVAL bar 12-23 12:45: off-session (bar hour 12:00 UTC)",
@@ -3261,7 +3257,11 @@
         "[2026-12-23 15:15:17 UTC] [FTMO] EVAL bar 12-23 15:00: no signal: no 20-bar low break | close=3575.97 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.83 ema50=3596.53 ema200=3607.40",
         "[2026-12-23 15:30:18 UTC] [FTMO] EVAL bar 12-23 15:15: no signal: no 20-bar low break, lower wick too big | close=3576.94 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.33 ema50=3595.77 ema200=3607.23",
         "[2026-12-23 15:45:19 UTC] [FTMO] EVAL bar 12-23 15:30: no signal: above VAL, no 20-bar low break | close=3581.90 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3568.29 ema50=3595.22 ema200=3606.64",
-        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
+        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42",
+        "[2026-12-23 16:03:00 UTC] [FTMO] ENGINE v2 START account=ftmo terminal=C:\\MT5\\ftmo\\terminal64.exe max_risk=2.0% auto_execute=True",
+        "[2026-12-23 16:03:00 UTC] [FTMO] credentials file found; connecting",
+        "[2026-12-23 16:03:01 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,087.61 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-23 16:03:01 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
       ]
     },
     "phase1": {
@@ -3309,7 +3309,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (38829 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (38830 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4883,7 +4883,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 2329769,
+      "state_age_sec": 2329811,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4906,10 +4906,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-23 11:30:03 UTC] [FTMO] EVAL bar 12-23 11:15: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 11:45:04 UTC] [FTMO] EVAL bar 12-23 11:30: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:00:05 UTC] [FTMO] EVAL bar 12-23 11:45: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:15:06 UTC] [FTMO] EVAL bar 12-23 12:00: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:30:07 UTC] [FTMO] EVAL bar 12-23 12:15: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:45:08 UTC] [FTMO] EVAL bar 12-23 12:30: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 13:00:09 UTC] [FTMO] EVAL bar 12-23 12:45: off-session (bar hour 12:00 UTC)",
@@ -4925,7 +4921,11 @@
         "[2026-12-23 15:15:17 UTC] [FTMO] EVAL bar 12-23 15:00: no signal: no 20-bar low break | close=3575.97 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.83 ema50=3596.53 ema200=3607.40",
         "[2026-12-23 15:30:18 UTC] [FTMO] EVAL bar 12-23 15:15: no signal: no 20-bar low break, lower wick too big | close=3576.94 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.33 ema50=3595.77 ema200=3607.23",
         "[2026-12-23 15:45:19 UTC] [FTMO] EVAL bar 12-23 15:30: no signal: above VAL, no 20-bar low break | close=3581.90 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3568.29 ema50=3595.22 ema200=3606.64",
-        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
+        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42",
+        "[2026-12-23 16:03:00 UTC] [FTMO] ENGINE v2 START account=ftmo terminal=C:\\MT5\\ftmo\\terminal64.exe max_risk=2.0% auto_execute=True",
+        "[2026-12-23 16:03:00 UTC] [FTMO] credentials file found; connecting",
+        "[2026-12-23 16:03:01 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,087.61 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-23 16:03:01 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
       ]
     },
     "competition": {
@@ -4973,7 +4973,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (38829 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (38830 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6537,7 +6537,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 2329776,
+      "state_age_sec": 2329818,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6560,10 +6560,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-23 11:30:03 UTC] [FTMO] EVAL bar 12-23 11:15: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 11:45:04 UTC] [FTMO] EVAL bar 12-23 11:30: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:00:05 UTC] [FTMO] EVAL bar 12-23 11:45: off-session (bar hour 11:00 UTC)",
-        "[2026-12-23 12:15:06 UTC] [FTMO] EVAL bar 12-23 12:00: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:30:07 UTC] [FTMO] EVAL bar 12-23 12:15: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 12:45:08 UTC] [FTMO] EVAL bar 12-23 12:30: off-session (bar hour 12:00 UTC)",
         "[2026-12-23 13:00:09 UTC] [FTMO] EVAL bar 12-23 12:45: off-session (bar hour 12:00 UTC)",
@@ -6579,7 +6575,11 @@
         "[2026-12-23 15:15:17 UTC] [FTMO] EVAL bar 12-23 15:00: no signal: no 20-bar low break | close=3575.97 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.83 ema50=3596.53 ema200=3607.40",
         "[2026-12-23 15:30:18 UTC] [FTMO] EVAL bar 12-23 15:15: no signal: no 20-bar low break, lower wick too big | close=3576.94 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3574.33 ema50=3595.77 ema200=3607.23",
         "[2026-12-23 15:45:19 UTC] [FTMO] EVAL bar 12-23 15:30: no signal: above VAL, no 20-bar low break | close=3581.90 VAH=3615.63 VAL=3579.72 hh20=3609.67 ll20=3568.29 ema50=3595.22 ema200=3606.64",
-        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
+        "[2026-12-23 16:00:00 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42",
+        "[2026-12-23 16:03:00 UTC] [FTMO] ENGINE v2 START account=ftmo terminal=C:\\MT5\\ftmo\\terminal64.exe max_risk=2.0% auto_execute=True",
+        "[2026-12-23 16:03:00 UTC] [FTMO] credentials file found; connecting",
+        "[2026-12-23 16:03:01 UTC] [FTMO] CONNECTED #540338873 FTMO-Server4 equity=$9,087.61 | terminal AutoTrading=True api_disabled=False account trade_allowed=True expert=True",
+        "[2026-12-23 16:03:01 UTC] [FTMO] EVAL bar 12-23 15:45: no signal: no 20-bar low break | close=3578.36 VAH=3615.63 VAL=3579.72 hh20=3609.64 ll20=3568.29 ema50=3594.56 ema200=3606.42"
       ]
     }
   }
