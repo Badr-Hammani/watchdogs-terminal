@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:04:30 UTC",
+  "updated_at": "2026-12-24 22:05:12 UTC",
   "primary_url": "https://city-symptoms-matter-ban.trycloudflare.com",
   "accounts": {
     "ftmo": {
@@ -47,9 +47,9 @@
       "all_rules_passed": false,
       "rules_block_reason": "Approaching Max Loss Floor ($9,000.00)",
       "watchdog": {
-        "status": "ONLINE - TRADING DISABLED",
-        "connected": true,
-        "trade_allowed": true,
+        "status": "OFFLINE - ENGINE DATA STALE (3 min old)",
+        "connected": false,
+        "trade_allowed": false,
         "expert_allowed": true,
         "server": "FTMO-Server4",
         "ping": "35 ms",
@@ -1655,11 +1655,11 @@
           "value": 3623.75
         }
       ],
-      "state_age_sec": 153,
+      "state_age_sec": 195,
       "engine_health": {
         "account": "ftmo",
-        "heartbeat_utc": "2026-12-24T22:04:17.467895+00:00",
-        "heartbeat_epoch": 1798149857.4678955,
+        "heartbeat_utc": "2026-12-24T22:04:37.900342+00:00",
+        "heartbeat_epoch": 1798149877.9003425,
         "terminal_path": "C:\\MT5\\ftmo\\terminal64.exe",
         "connected": false,
         "terminal_autotrading": false,
@@ -1668,7 +1668,7 @@
         "login": null,
         "server": null,
         "equity": null,
-        "consecutive_failures": 1,
+        "consecutive_failures": 2,
         "last_error": "initialize failed: (-6, 'Terminal: Authorization failed')",
         "last_signal_eval": "bar 12-24 18:15: off-session (bar hour 18:00 UTC)",
         "last_order": "2026-12-24T03:00:04.910100+00:00 BUY 0.1L XAUUSD @ 0.0 SL 3624.42 TP 3654.41 ticket 195272246 risk $99.96 (1.10%)",
@@ -1676,10 +1676,8 @@
         "stage": "connect",
         "can_trade": false
       },
+      "status": "STALE",
       "bot_logs": [
-        "[2026-12-24 15:15:06 UTC] [FTMO] EVAL bar 12-24 15:00: no signal: no 20-bar high break | close=3646.88 VAH=3616.88 VAL=3580.44 hh20=3655.80 ll20=3630.93 ema50=3639.97 ema200=3622.79",
-        "[2026-12-24 15:30:07 UTC] [FTMO] EVAL bar 12-24 15:15: no signal: no 20-bar high break | close=3642.51 VAH=3616.88 VAL=3580.44 hh20=3652.25 ll20=3630.93 ema50=3640.07 ema200=3623.01",
-        "[2026-12-24 15:45:08 UTC] [FTMO] EVAL bar 12-24 15:30: no signal: no trend regime | close=3639.16 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3640.03 ema200=3622.92",
         "[2026-12-24 16:00:09 UTC] [FTMO] EVAL bar 12-24 15:45: no signal: no trend regime | close=3634.37 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3639.81 ema200=3623.12",
         "[2026-12-24 16:15:10 UTC] [FTMO] EVAL bar 12-24 16:00: no signal: no trend regime | close=3632.81 VAH=3616.88 VAL=3580.44 hh20=3649.21 ll20=3630.93 ema50=3639.54 ema200=3623.14",
         "[2026-12-24 16:30:11 UTC] [FTMO] EVAL bar 12-24 16:15: no signal: no trend regime | close=3634.01 VAH=3616.88 VAL=3580.44 hh20=3648.97 ll20=3630.93 ema50=3639.32 ema200=3623.22",
@@ -1696,7 +1694,10 @@
         "[2026-12-24 22:02:49 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
         "[2026-12-24 22:03:09 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2026-12-24 22:03:09 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
-        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
+        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
+        "[2026-12-24 22:04:37 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     },
     "exness": {
@@ -1744,7 +1745,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (40631 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (40632 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3234,7 +3235,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 2437884,
+      "state_age_sec": 2437926,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3257,9 +3258,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-24 15:15:06 UTC] [FTMO] EVAL bar 12-24 15:00: no signal: no 20-bar high break | close=3646.88 VAH=3616.88 VAL=3580.44 hh20=3655.80 ll20=3630.93 ema50=3639.97 ema200=3622.79",
-        "[2026-12-24 15:30:07 UTC] [FTMO] EVAL bar 12-24 15:15: no signal: no 20-bar high break | close=3642.51 VAH=3616.88 VAL=3580.44 hh20=3652.25 ll20=3630.93 ema50=3640.07 ema200=3623.01",
-        "[2026-12-24 15:45:08 UTC] [FTMO] EVAL bar 12-24 15:30: no signal: no trend regime | close=3639.16 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3640.03 ema200=3622.92",
         "[2026-12-24 16:00:09 UTC] [FTMO] EVAL bar 12-24 15:45: no signal: no trend regime | close=3634.37 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3639.81 ema200=3623.12",
         "[2026-12-24 16:15:10 UTC] [FTMO] EVAL bar 12-24 16:00: no signal: no trend regime | close=3632.81 VAH=3616.88 VAL=3580.44 hh20=3649.21 ll20=3630.93 ema50=3639.54 ema200=3623.14",
         "[2026-12-24 16:30:11 UTC] [FTMO] EVAL bar 12-24 16:15: no signal: no trend regime | close=3634.01 VAH=3616.88 VAL=3580.44 hh20=3648.97 ll20=3630.93 ema50=3639.32 ema200=3623.22",
@@ -3276,7 +3274,10 @@
         "[2026-12-24 22:02:49 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
         "[2026-12-24 22:03:09 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2026-12-24 22:03:09 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
-        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
+        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
+        "[2026-12-24 22:04:37 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     },
     "phase1": {
@@ -3324,7 +3325,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (40631 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (40632 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4898,7 +4899,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 2437878,
+      "state_age_sec": 2437920,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4921,9 +4922,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-24 15:15:06 UTC] [FTMO] EVAL bar 12-24 15:00: no signal: no 20-bar high break | close=3646.88 VAH=3616.88 VAL=3580.44 hh20=3655.80 ll20=3630.93 ema50=3639.97 ema200=3622.79",
-        "[2026-12-24 15:30:07 UTC] [FTMO] EVAL bar 12-24 15:15: no signal: no 20-bar high break | close=3642.51 VAH=3616.88 VAL=3580.44 hh20=3652.25 ll20=3630.93 ema50=3640.07 ema200=3623.01",
-        "[2026-12-24 15:45:08 UTC] [FTMO] EVAL bar 12-24 15:30: no signal: no trend regime | close=3639.16 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3640.03 ema200=3622.92",
         "[2026-12-24 16:00:09 UTC] [FTMO] EVAL bar 12-24 15:45: no signal: no trend regime | close=3634.37 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3639.81 ema200=3623.12",
         "[2026-12-24 16:15:10 UTC] [FTMO] EVAL bar 12-24 16:00: no signal: no trend regime | close=3632.81 VAH=3616.88 VAL=3580.44 hh20=3649.21 ll20=3630.93 ema50=3639.54 ema200=3623.14",
         "[2026-12-24 16:30:11 UTC] [FTMO] EVAL bar 12-24 16:15: no signal: no trend regime | close=3634.01 VAH=3616.88 VAL=3580.44 hh20=3648.97 ll20=3630.93 ema50=3639.32 ema200=3623.22",
@@ -4940,7 +4938,10 @@
         "[2026-12-24 22:02:49 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
         "[2026-12-24 22:03:09 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2026-12-24 22:03:09 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
-        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
+        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
+        "[2026-12-24 22:04:37 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     },
     "competition": {
@@ -4988,7 +4989,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (40631 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (40632 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6552,7 +6553,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 2437885,
+      "state_age_sec": 2437928,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6575,9 +6576,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-24 15:15:06 UTC] [FTMO] EVAL bar 12-24 15:00: no signal: no 20-bar high break | close=3646.88 VAH=3616.88 VAL=3580.44 hh20=3655.80 ll20=3630.93 ema50=3639.97 ema200=3622.79",
-        "[2026-12-24 15:30:07 UTC] [FTMO] EVAL bar 12-24 15:15: no signal: no 20-bar high break | close=3642.51 VAH=3616.88 VAL=3580.44 hh20=3652.25 ll20=3630.93 ema50=3640.07 ema200=3623.01",
-        "[2026-12-24 15:45:08 UTC] [FTMO] EVAL bar 12-24 15:30: no signal: no trend regime | close=3639.16 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3640.03 ema200=3622.92",
         "[2026-12-24 16:00:09 UTC] [FTMO] EVAL bar 12-24 15:45: no signal: no trend regime | close=3634.37 VAH=3616.88 VAL=3580.44 hh20=3649.48 ll20=3630.93 ema50=3639.81 ema200=3623.12",
         "[2026-12-24 16:15:10 UTC] [FTMO] EVAL bar 12-24 16:00: no signal: no trend regime | close=3632.81 VAH=3616.88 VAL=3580.44 hh20=3649.21 ll20=3630.93 ema50=3639.54 ema200=3623.14",
         "[2026-12-24 16:30:11 UTC] [FTMO] EVAL bar 12-24 16:15: no signal: no trend regime | close=3634.01 VAH=3616.88 VAL=3580.44 hh20=3648.97 ll20=3630.93 ema50=3639.32 ema200=3623.22",
@@ -6594,7 +6592,10 @@
         "[2026-12-24 22:02:49 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
         "[2026-12-24 22:03:09 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2026-12-24 22:03:09 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
-        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)"
+        "[2026-12-24 22:04:17 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
+        "[2026-12-24 22:04:37 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2026-12-24 22:04:58 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     }
   }
