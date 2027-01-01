@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 22:04:46 UTC",
+  "updated_at": "2027-01-01 22:05:28 UTC",
   "primary_url": "https://city-symptoms-matter-ban.trycloudflare.com",
   "accounts": {
     "ftmo": {
@@ -47,9 +47,9 @@
       "all_rules_passed": false,
       "rules_block_reason": "Approaching Max Loss Floor ($9,000.00)",
       "watchdog": {
-        "status": "ONLINE - TRADING DISABLED",
-        "connected": true,
-        "trade_allowed": true,
+        "status": "OFFLINE - ENGINE DATA STALE (3 min old)",
+        "connected": false,
+        "trade_allowed": false,
         "expert_allowed": true,
         "server": "FTMO-Server4",
         "ping": "10000 ms",
@@ -1565,7 +1565,7 @@
           "value": 3562.28
         }
       ],
-      "state_age_sec": 168,
+      "state_age_sec": 210,
       "engine_health": {
         "account": "ftmo",
         "heartbeat_utc": "2027-01-01T22:04:28.493299+00:00",
@@ -1586,9 +1586,8 @@
         "stage": "connect",
         "can_trade": false
       },
+      "status": "STALE",
       "bot_logs": [
-        "[2026-12-31 20:00:06 UTC] [FTMO] EVAL bar 12-31 19:45: off-session (bar hour 19:00 UTC)",
-        "[2026-12-31 20:15:07 UTC] [FTMO] EVAL bar 12-31 20:00: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:30:08 UTC] [FTMO] EVAL bar 12-31 20:15: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:45:09 UTC] [FTMO] EVAL bar 12-31 20:30: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 21:00:11 UTC] [FTMO] EVAL bar 12-31 20:45: off-session (bar hour 20:00 UTC)",
@@ -1606,7 +1605,9 @@
         "[2027-01-01 22:03:03 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2027-01-01 22:03:03 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
         "[2027-01-01 22:04:08 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
-        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)"
+        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     },
     "exness": {
@@ -1654,7 +1655,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (52151 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (52152 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -3144,7 +3145,7 @@
           "value": 3567.29
         }
       ],
-      "state_age_sec": 3129100,
+      "state_age_sec": 3129142,
       "engine_health": {
         "account": "exness",
         "heartbeat_utc": "2026-11-26T16:53:05.450836+00:00",
@@ -3167,8 +3168,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-31 20:00:06 UTC] [FTMO] EVAL bar 12-31 19:45: off-session (bar hour 19:00 UTC)",
-        "[2026-12-31 20:15:07 UTC] [FTMO] EVAL bar 12-31 20:00: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:30:08 UTC] [FTMO] EVAL bar 12-31 20:15: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:45:09 UTC] [FTMO] EVAL bar 12-31 20:30: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 21:00:11 UTC] [FTMO] EVAL bar 12-31 20:45: off-session (bar hour 20:00 UTC)",
@@ -3186,7 +3185,9 @@
         "[2027-01-01 22:03:03 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2027-01-01 22:03:03 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
         "[2027-01-01 22:04:08 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
-        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)"
+        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     },
     "phase1": {
@@ -3234,7 +3235,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (52151 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (52152 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -4808,7 +4809,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 3129094,
+      "state_age_sec": 3129136,
       "engine_health": {
         "account": "phase1",
         "heartbeat_utc": "2026-11-26T16:53:11.377674+00:00",
@@ -4831,8 +4832,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-31 20:00:06 UTC] [FTMO] EVAL bar 12-31 19:45: off-session (bar hour 19:00 UTC)",
-        "[2026-12-31 20:15:07 UTC] [FTMO] EVAL bar 12-31 20:00: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:30:08 UTC] [FTMO] EVAL bar 12-31 20:15: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:45:09 UTC] [FTMO] EVAL bar 12-31 20:30: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 21:00:11 UTC] [FTMO] EVAL bar 12-31 20:45: off-session (bar hour 20:00 UTC)",
@@ -4850,7 +4849,9 @@
         "[2027-01-01 22:03:03 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2027-01-01 22:03:03 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
         "[2027-01-01 22:04:08 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
-        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)"
+        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     },
     "competition": {
@@ -4898,7 +4899,7 @@
       "all_rules_passed": true,
       "rules_block_reason": null,
       "watchdog": {
-        "status": "OFFLINE - ENGINE DATA STALE (52151 min old)",
+        "status": "OFFLINE - ENGINE DATA STALE (52152 min old)",
         "connected": false,
         "trade_allowed": false,
         "expert_allowed": true,
@@ -6462,7 +6463,7 @@
           "value": 3567.17
         }
       ],
-      "state_age_sec": 3129101,
+      "state_age_sec": 3129143,
       "engine_health": {
         "account": "competition",
         "heartbeat_utc": "2026-11-26T16:53:04.308876+00:00",
@@ -6485,8 +6486,6 @@
       },
       "status": "STALE",
       "bot_logs": [
-        "[2026-12-31 20:00:06 UTC] [FTMO] EVAL bar 12-31 19:45: off-session (bar hour 19:00 UTC)",
-        "[2026-12-31 20:15:07 UTC] [FTMO] EVAL bar 12-31 20:00: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:30:08 UTC] [FTMO] EVAL bar 12-31 20:15: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 20:45:09 UTC] [FTMO] EVAL bar 12-31 20:30: off-session (bar hour 20:00 UTC)",
         "[2026-12-31 21:00:11 UTC] [FTMO] EVAL bar 12-31 20:45: off-session (bar hour 20:00 UTC)",
@@ -6504,7 +6503,9 @@
         "[2027-01-01 22:03:03 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
         "[2027-01-01 22:03:03 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe",
         "[2027-01-01 22:04:08 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 1)",
-        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)"
+        "[2027-01-01 22:04:28 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 2)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] initialize failed: (-6, 'Terminal: Authorization failed') (failure 3)",
+        "[2027-01-01 22:04:48 UTC] [FTMO] RECOVERY: restarting own terminal C:\\MT5\\ftmo\\terminal64.exe"
       ]
     }
   }
